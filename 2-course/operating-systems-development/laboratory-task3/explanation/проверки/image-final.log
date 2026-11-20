@@ -1,0 +1,1553 @@
++ arm-linux-readelf -A /home/geraa/ev3-lab-work-20261111/kit/build/busybox/busybox
+Attribute Section: aeabi
+File Attributes
+  Tag_CPU_name: "5TEJ"
+  Tag_CPU_arch: v5TEJ
+  Tag_ARM_ISA_use: Yes
+  Tag_THUMB_ISA_use: Thumb-2
+  Tag_ABI_PCS_wchar_t: 4
+  Tag_ABI_FP_rounding: Needed
+  Tag_ABI_FP_denormal: Needed
+  Tag_ABI_FP_exceptions: Needed
+  Tag_ABI_FP_number_model: IEEE 754
+  Tag_ABI_align_needed: 8-byte
+  Tag_ABI_enum_size: int
+  Tag_ABI_optimization_goals: Aggressive Speed
++ arm-linux-readelf -A /home/geraa/ev3-lab-work-20261111/kit/build/kernel-info-arm
+Attribute Section: aeabi
+File Attributes
+  Tag_CPU_name: "5TEJ"
+  Tag_CPU_arch: v5TEJ
+  Tag_ARM_ISA_use: Yes
+  Tag_THUMB_ISA_use: Thumb-2
+  Tag_ABI_PCS_wchar_t: 4
+  Tag_ABI_FP_rounding: Needed
+  Tag_ABI_FP_denormal: Needed
+  Tag_ABI_FP_exceptions: Needed
+  Tag_ABI_FP_number_model: IEEE 754
+  Tag_ABI_align_needed: 8-byte
+  Tag_ABI_enum_size: int
+  Tag_ABI_optimization_goals: Aggressive Speed
++ mformat -F -v EV3BOOT -i /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/boot.fat ::
++ mcopy -i /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/boot.fat /home/geraa/ev3-lab-work-20261111/kit/build/uImage ::/uImage
++ fakeroot -- sh /home/geraa/ev3-lab-work-20261111/kit/scripts/make_ext4.sh /home/geraa/ev3-lab-work-20261111/kit/build/rootfs /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
++ debugfs -R stat /root/kernel-info /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 68   Type: regular    Mode:  0755   Flags: 0x80000
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 93332
+File ACL: 0
+Links: 1   Blockcount: 184
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+EXTENTS:
+(0-22):7274-7296
++ debugfs -R stat /etc/rcS /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 64   Type: regular    Mode:  0755   Flags: 0x80000
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 266
+File ACL: 0
+Links: 1   Blockcount: 8
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+EXTENTS:
+(0):7270
++ debugfs -R stat /etc/rcK /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 63   Type: regular    Mode:  0755   Flags: 0x80000
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 349
+File ACL: 0
+Links: 1   Blockcount: 8
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+EXTENTS:
+(0):7269
++ debugfs -R cat /etc/ev3-lab-id /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+EV3-LAB-SD-ONLY-v1
++ debugfs -R dump /bin/busybox /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-hj33qd11/file-0 /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /root/kernel-info /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-hj33qd11/file-1 /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /etc/inittab /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-hj33qd11/file-2 /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /etc/rcK /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-hj33qd11/file-3 /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /etc/rcS /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-hj33qd11/file-4 /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /etc/ev3-lab-id /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-hj33qd11/file-5 /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R stat /sbin/init /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 70   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 14
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "../bin/busybox"
++ debugfs -R stat /bin/[ /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 13   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/[[ /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 14   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/ash /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 15   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/blkid /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 16   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/cat /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 18   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/chmod /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 19   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/cp /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 20   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/cttyhack /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 21   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/date /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 22   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/df /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 23   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/echo /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 24   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/env /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 25   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/find /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 26   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/free /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 27   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/grep /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 28   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/halt /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 29   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/head /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 30   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/id /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 31   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/init /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 32   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/kill /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 33   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/ln /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 34   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/ls /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 35   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/mkdir /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 36   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/mount /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 37   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/mv /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 38   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/poweroff /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 39   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/printf /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 40   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/ps /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 41   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/pwd /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 42   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/readlink /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 43   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/reboot /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 44   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/rm /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 45   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/sed /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 46   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/setsid /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 47   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/sh /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 48   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/sleep /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 49   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/switch_root /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 50   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/sync /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 51   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/tail /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 52   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/test /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 53   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/touch /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 54   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/umount /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 55   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/uname /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 56   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/wc /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 57   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/whoami /home/geraa/ev3-lab-work-20261111/kit/build/image-stage-yuz01c9b/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 58   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
+Created ordinary file: /home/geraa/ev3-lab-work-20261111/kit/build/sd.img
++ arm-linux-readelf -A /home/geraa/ev3-lab-work-20261111/kit/build/kernel-info-arm
+Attribute Section: aeabi
+File Attributes
+  Tag_CPU_name: "5TEJ"
+  Tag_CPU_arch: v5TEJ
+  Tag_ARM_ISA_use: Yes
+  Tag_THUMB_ISA_use: Thumb-2
+  Tag_ABI_PCS_wchar_t: 4
+  Tag_ABI_FP_rounding: Needed
+  Tag_ABI_FP_denormal: Needed
+  Tag_ABI_FP_exceptions: Needed
+  Tag_ABI_FP_number_model: IEEE 754
+  Tag_ABI_align_needed: 8-byte
+  Tag_ABI_enum_size: int
+  Tag_ABI_optimization_goals: Aggressive Speed
++ arm-linux-readelf -A /home/geraa/ev3-lab-work-20261111/kit/build/busybox/busybox
+Attribute Section: aeabi
+File Attributes
+  Tag_CPU_name: "5TEJ"
+  Tag_CPU_arch: v5TEJ
+  Tag_ARM_ISA_use: Yes
+  Tag_THUMB_ISA_use: Thumb-2
+  Tag_ABI_PCS_wchar_t: 4
+  Tag_ABI_FP_rounding: Needed
+  Tag_ABI_FP_denormal: Needed
+  Tag_ABI_FP_exceptions: Needed
+  Tag_ABI_FP_number_model: IEEE 754
+  Tag_ABI_align_needed: 8-byte
+  Tag_ABI_enum_size: int
+  Tag_ABI_optimization_goals: Aggressive Speed
++ debugfs -R stat /root/kernel-info /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 68   Type: regular    Mode:  0755   Flags: 0x80000
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 93332
+File ACL: 0
+Links: 1   Blockcount: 184
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+EXTENTS:
+(0-22):7274-7296
++ debugfs -R stat /etc/rcS /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 64   Type: regular    Mode:  0755   Flags: 0x80000
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 266
+File ACL: 0
+Links: 1   Blockcount: 8
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+EXTENTS:
+(0):7270
++ debugfs -R stat /etc/rcK /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 63   Type: regular    Mode:  0755   Flags: 0x80000
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 349
+File ACL: 0
+Links: 1   Blockcount: 8
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+EXTENTS:
+(0):7269
++ debugfs -R cat /etc/ev3-lab-id /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+EV3-LAB-SD-ONLY-v1
++ debugfs -R dump /bin/busybox /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-30o7b28m/file-0 /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /root/kernel-info /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-30o7b28m/file-1 /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /etc/inittab /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-30o7b28m/file-2 /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /etc/rcK /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-30o7b28m/file-3 /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /etc/rcS /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-30o7b28m/file-4 /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R dump /etc/ev3-lab-id /home/geraa/ev3-lab-work-20261111/kit/build/root-verify-30o7b28m/file-5 /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
++ debugfs -R stat /sbin/init /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 70   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 14
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "../bin/busybox"
++ debugfs -R stat /bin/[ /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 13   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/[[ /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 14   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/ash /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 15   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/blkid /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 16   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/cat /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 18   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/chmod /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 19   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/cp /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 20   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/cttyhack /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 21   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/date /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 22   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/df /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 23   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/echo /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 24   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/env /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 25   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/find /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 26   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/free /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 27   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/grep /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 28   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/halt /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 29   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/head /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 30   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/id /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 31   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/init /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 32   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/kill /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 33   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/ln /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 34   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/ls /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 35   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/mkdir /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 36   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/mount /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 37   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/mv /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 38   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/poweroff /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 39   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/printf /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 40   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/ps /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 41   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/pwd /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 42   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/readlink /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 43   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/reboot /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 44   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/rm /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 45   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/sed /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 46   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/setsid /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 47   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/sh /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 48   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/sleep /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 49   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/switch_root /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 50   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/sync /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 51   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/tail /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 52   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/test /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 53   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/touch /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 54   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/umount /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 55   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/uname /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 56   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/wc /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 57   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ debugfs -R stat /bin/whoami /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/root.ext4
+debugfs 1.47.0 (5-Feb-2023)
+Inode: 58   Type: symlink    Mode:  0777   Flags: 0x0
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 7
+File ACL: 0
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ atime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+ mtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+crtime: 0x6af3ec3a:00000000 -- Wed Nov 11 10:16:58 2026
+Size of extra inode fields: 32
+Fast link dest: "busybox"
++ mdir -a -b -i /home/geraa/ev3-lab-work-20261111/kit/build/sd.img@@1048576 ::/
+::/uImage
++ mcopy -i /home/geraa/ev3-lab-work-20261111/kit/build/sd.img@@1048576 ::/uImage /home/geraa/ev3-lab-work-20261111/kit/build/audit-stage-i88pqowm/uImage
+{
+  "computer_file_checks": "passed",
+  "hardware_approval": false,
+  "hardware_tested": false,
+  "stock_firmware": "unknown",
+  "kernel_info": {
+    "sha256": "c18c5dca3a73265b83bd3fdf356c81b55eb39c649770afc72caf2a3cd5e9dd1a",
+    "bytes": 93332,
+    "elf32_arm_static": true,
+    "armv5_cpu_attribute_checked": true,
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_CPU_name: \"5TEJ\"\n  Tag_CPU_arch: v5TEJ\n  Tag_ARM_ISA_use: Yes\n  Tag_THUMB_ISA_use: Thumb-2\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_rounding: Needed\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Needed\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Speed\n",
+    "thumb2_metadata_requires_instruction_review": true,
+    "instruction_execution_tested": false
+  },
+  "busybox": {
+    "sha256": "57b5cabff9195117b956540abde847bbe79abe4e5f8c601e5eb044270d92116c",
+    "bytes": 361732,
+    "elf32_arm_static": true,
+    "armv5_cpu_attribute_checked": true,
+    "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_CPU_name: \"5TEJ\"\n  Tag_CPU_arch: v5TEJ\n  Tag_ARM_ISA_use: Yes\n  Tag_THUMB_ISA_use: Thumb-2\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_rounding: Needed\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Needed\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Aggressive Speed\n",
+    "thumb2_metadata_requires_instruction_review": true,
+    "instruction_execution_tested": false
+  },
+  "uImage": {
+    "load": "0xc0008000",
+    "entry": "0xc0008000",
+    "payload_bytes": 3493376,
+    "sha256": "8cb74917636e2b8f8bea7e06b80be3625bdf8a929f6376cce907193f9d39bb0c",
+    "hardware_load_address_verified": false,
+    "reserved_upper_ram_bytes": 8388608
+  },
+  "dtb": {
+    "sha256": "00677f77e1ee33859a9439dcbe04f87d0d2348708263f5aa859f70371101fe9a",
+    "size": 20040,
+    "disabled_internal_controllers": true
+  },
+  "image": {
+    "bytes": 268435456,
+    "sha256": "e451f1c65c6c3b8d57df6ba05d99f1f6360dc39924b26e9c330083ccb21ff5be",
+    "boot_start_sector": 2048,
+    "root_start_sector": 133120,
+    "root_label": "EV3ROOT"
+  },
+  "rootfs": {
+    "root_ownership": true,
+    "kernel_info_mode": "0755",
+    "marker": true,
+    "approved_file_hashes": {
+      "/bin/busybox": "57b5cabff9195117b956540abde847bbe79abe4e5f8c601e5eb044270d92116c",
+      "/root/kernel-info": "c18c5dca3a73265b83bd3fdf356c81b55eb39c649770afc72caf2a3cd5e9dd1a",
+      "/etc/inittab": "9dc568268a0f034f773a92ddc6416c6694577d2e5dd056905085baa03f3219a4",
+      "/etc/rcK": "1128f3a1380bd6e90d04c20347eb67cb4dcc2e629d195999d6753a2863c99faf",
+      "/etc/rcS": "73668ffea33c018581d0bd3aef736a12167f59b29bd21ed2ba24dd7a2336c81e",
+      "/etc/ev3-lab-id": "1fe92778d0c659393bb381dcfeb06f8af6e7aa0969a37ec40d0ff7c2a8d7d5db"
+    }
+  },
+  "kernel_build_record": {
+    "kernelrelease": "6.18.0",
+    "upstream_dts_sha256": "0acc6acbc4f261692ab888ad7e3f3a3c820f107e60c290c1a7752e1804ca3372",
+    "override_dts_sha256": "9716544ef7aa812458def2933c460b9597f0965601e94f9fb1a807883bd992b6",
+    "config_sha256": "492c5aace3bb469f993a74cbc44bc0d34856cbd9b950986dd9fc2985691d627f",
+    "uncompressed_Image_bytes": 6802092,
+    "zImage_sha256": "ce96165f678c3ec16a11a8eb3fb28982d8494d725564244d6746b0fb1e782bb6",
+    "dtb_sha256": "00677f77e1ee33859a9439dcbe04f87d0d2348708263f5aa859f70371101fe9a",
+    "initramfs_sha256": "b3c76df5f5eb4585e2db527eb37e5f7fde45e9172325b920effe7506bce97332",
+    "init_template_sha256": "d6d839c68b2501da9ff7487e88d39c31d3b63f69f2e82efd30c24e3619f73f9d",
+    "busybox_sha256": "57b5cabff9195117b956540abde847bbe79abe4e5f8c601e5eb044270d92116c",
+    "linux_fragment_sha256": "4e2dad77d4e87223be0fc570301926c148311b97c1f7aee3bfb490dbc046ec25",
+    "source_commit": "7d0a66e4bb9081d75c82ec4957c50034cb0ea449",
+    "hardware_tested": false
+  },
+  "not_proven": [
+    "stock loader memory/load addresses",
+    "USB console on physical EV3",
+    "normal and emergency shutdown",
+    "absence of every possible hardware side effect"
+  ]
+}

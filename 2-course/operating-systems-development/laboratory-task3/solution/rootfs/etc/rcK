@@ -1,0 +1,12 @@
+#!/bin/sh
+export PATH=/bin:/sbin
+
+echo "Stopping EV3 SD system. Keep SD inserted."
+sync
+umount /tmp || echo "tmpfs still busy" >&2
+mount -o remount,ro / || {
+    echo "ERROR: SD root remount read-only failed; do not remove SD." >&2
+    echo "Shutdown paused. Leave power and SD connected; report the error." >&2
+    while :; do sleep 5; done
+}
+sync

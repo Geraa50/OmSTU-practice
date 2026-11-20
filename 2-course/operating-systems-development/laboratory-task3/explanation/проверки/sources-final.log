@@ -1,0 +1,15 @@
++ git rev-parse HEAD
+7d0a66e4bb9081d75c82ec4957c50034cb0ea449
++ git rev-parse refs/tags/v6.18
+f7b88edb52c8dd01b7e576390d658ae6eef0e134
++ git status --porcelain --untracked-files=no
++ git rev-parse HEAD
+fc71374dfccd46448c62947269a35f1420d7ee28
++ git rev-parse refs/tags/1_38_0
+fc71374dfccd46448c62947269a35f1420d7ee28
++ git status --porcelain --untracked-files=no
++ git rev-parse HEAD
+5508406582f6f7120dce0c4b3059819a41788db2
++ git rev-parse refs/tags/v2026.10
+a58e2b7af42c179ace2c6210de0a219fa3f3cf3c
++ git status --porcelain --untracked-files=no

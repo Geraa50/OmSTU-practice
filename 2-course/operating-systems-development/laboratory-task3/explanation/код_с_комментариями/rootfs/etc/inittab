@@ -1,0 +1,6 @@
+# Формат BusyBox init: id:runlevels:action:process. sysinit выполняется при запуске и ожидается; пустые первые поля здесь намеренные.
+::sysinit:/etc/rcS
+# Открываем /dev/ttyGS0 и запускаем shell; respawn перезапускает её после выхода. Начальный минус задаёт login-shell. Это локальная root-оболочка без пароля, не сетевой сервис.
+ttyGS0::respawn:-/bin/sh
+# Перед выключением init запускает rcK и ждёт его. В rcK есть остановка при неудачном read-only-remount SD-корня.
+::shutdown:/etc/rcK

@@ -1,0 +1,73 @@
+#!/bin/sh
+# Учебная копия: исполняемые строки совпадают с Решение/initramfs/init.
+# В начальной системе ищем команды только в её /bin и /sbin, без посторонних каталогов.
+export PATH=/bin:/sbin
+
+# Функция остановки принимает причину в аргументах. Вызывается только там, где явно написано || fail.
+fail() {
+    # $* подставляет все аргументы с объяснением ошибки; >&2 направляет сообщение в поток ошибок.
+    echo "EV3 LAB: $*" >&2
+    # Сообщаем, что переход к постоянной системе не выполнен. Внутреннюю память этот скрипт не монтирует.
+    echo "Stopped before switch_root. Internal storage is not mounted." >&2
+    # Двоеточие : всегда успешно. Цикл удерживает PID 1 живым, чтобы он не завершился после ошибки.
+    while :; do
+        # Запускаем доступную оболочку из известного бинарника. Возможность её увидеть зависит от работающей консоли.
+        /bin/busybox sh
+        # После выхода из оболочки ждём секунду и открываем её снова; код не пытается прошивать или загружать штатную систему.
+        /bin/busybox sleep 1
+    done
+}
+
+# Подключаем виртуальные файлы устройств. -t задаёт тип. При ошибке || вызывает fail.
+/bin/busybox mount -t devtmpfs devtmpfs /dev || fail "devtmpfs"
+# Подключаем сведения ядра и процессов в RAM-интерфейсе proc. Это не внутренний накопитель.
+/bin/busybox mount -t proc proc /proc || fail "proc"
+# sysfs содержит сведения об обнаруженных устройствах; ниже по ним проверяется тип карты.
+/bin/busybox mount -t sysfs sysfs /sys || fail "sysfs"
+
+# Счётчик ожидания начинается с нуля. В shell пробелы вокруг знака = здесь недопустимы.
+attempt=0
+# -b проверяет существование блочного устройства. Ждём только второй раздел первой MMC-карты, не перебираем другие диски.
+while [ ! -b /dev/mmcblk0p2 ]; do
+    # -lt означает меньше. После 30 неудачных ожиданий останавливаем переход, а не ждём бесконечно.
+    [ "$attempt" -lt 30 ] || fail "SD partition mmcblk0p2 missing after 30 seconds"
+    # Одна попытка отделена от следующей секундой, чтобы дать драйверу время обнаружить карту.
+    /bin/busybox sleep 1
+    # $((...)) выполняет целочисленную арифметику оболочки; увеличиваем число попыток.
+    attempt=$((attempt + 1))
+done
+
+# $(...) подставляет вывод blkid. Утилита читает сигнатуру раздела; команда не форматирует его.
+identity=$(/bin/busybox blkid /dev/mmcblk0p2) || fail "cannot identify SD root"
+# case проверяет наличие ожидаемой метки. * означает произвольный окружающий текст, ;; завершает ветку.
+case "$identity" in *'LABEL="EV3ROOT"'*) ;; *) fail "unexpected SD label" ;; esac
+# Отдельно требуется именно ext4. Совпадение метки само по себе не подтверждает тип файловой системы.
+case "$identity" in *'TYPE="ext4"'*) ;; *) fail "SD root must be ext4" ;; esac
+# Проверяем наличие kernel-информации о разделе; -e означает существование пути.
+[ -e /sys/class/block/mmcblk0p2/partition ] || fail "not an SD partition"
+# Значение kernel-атрибута должно быть 2. Кавычки сохраняют результат подстановки одним аргументом.
+[ "$(/bin/busybox cat /sys/class/block/mmcblk0p2/partition)" = 2 ] || fail "wrong partition"
+# Тип родительского устройства должен быть SD. Нельзя подменить эту проверку одним похожим именем /dev.
+[ "$(/bin/busybox cat /sys/class/block/mmcblk0/device/type)" = SD ] || fail "root device is not an SD card"
+
+# Первое монтирование только для чтения: ro запрещает запись, noload запрещает воспроизведение ext4-журнала. Цель — только карта.
+/bin/busybox mount -t ext4 -o ro,noload /dev/mmcblk0p2 /newroot || fail "cannot inspect rootfs"
+# Проверяем маркер нашей сборки. 2>/dev/null скрывает лишь сообщение cat; отсутствие/несовпадение маркера всё равно вызывает fail.
+[ "$(/bin/busybox cat /newroot/etc/ev3-lab-id 2>/dev/null)" = EV3-LAB-SD-ONLY-v1 ] || fail "wrong rootfs marker"
+# -x проверяет, что новый init доступен как исполняемый файл; далее он станет постоянным PID 1.
+[ -x /newroot/sbin/init ] || fail "missing init"
+# До разрешения записи проверяем наличие исполняемой программы лабораторной.
+[ -x /newroot/root/kernel-info ] || fail "missing kernel-info"
+# Завершаем предварительное read-only-монтирование, проверяя, что оно действительно снято.
+/bin/busybox umount /newroot || fail "cannot unmount inspection root"
+# Только после проверки подключаем тот же SD-раздел на чтение и запись. Для сохранения файла нужна запись на карту, не на внутреннюю flash.
+/bin/busybox mount -t ext4 -o rw /dev/mmcblk0p2 /newroot || fail "cannot mount SD root"
+
+# Перемещаем уже подключённую виртуальную proc внутрь будущего корня. Это не копирование её файлов.
+/bin/busybox mount -o move /proc /newroot/proc || fail "move proc"
+# Так же сохраняем sysfs для постоянной системы.
+/bin/busybox mount -o move /sys /newroot/sys || fail "move sys"
+# Перемещаем devtmpfs последней; открытые stdin/stdout консоли не закрываются этим перемещением.
+/bin/busybox mount -o move /dev /newroot/dev || fail "move dev"
+# exec заменяет текущий процесс, не создавая второй PID 1. switch_root меняет корень и запускает /sbin/init. Ошибка уже исполняемого applet может завершить PID 1: это отдельная неисправность, а не возврат в fail.
+exec /bin/busybox switch_root /newroot /sbin/init

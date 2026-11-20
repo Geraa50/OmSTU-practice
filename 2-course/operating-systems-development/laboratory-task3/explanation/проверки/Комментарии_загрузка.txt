@@ -1,0 +1,27 @@
+Дата: 2026-11-11
+Проверка учебных копий загрузочных файлов. EV3 и карта не использованы.
+Удаляются только полные строки комментариев и пустые строки; исполняемые строки не нормализуются.
+
+initramfs/init: canonical equality PASS
+original SHA256: d6d839c68b2501da9ff7487e88d39c31d3b63f69f2e82efd30c24e3619f73f9d
+annotated SHA256: 96f670dd37594799bcc869b7057e2951fdfc5d823052a95304f55f1dbb17cf96
+sh -n ОС/Задание 3 - EV3/Решение/initramfs/init: PASS (exit 0)
+sh -n ОС/Задание 3 - EV3/Разбор/код_с_комментариями/initramfs/init: PASS (exit 0)
+
+rootfs/etc/rcS: canonical equality PASS
+original SHA256: 73668ffea33c018581d0bd3aef736a12167f59b29bd21ed2ba24dd7a2336c81e
+annotated SHA256: c4a2e094c4cf94ebb8f3e39527847e8d5ffa5b763e71c88de4a6e950bce354c2
+sh -n ОС/Задание 3 - EV3/Решение/rootfs/etc/rcS: PASS (exit 0)
+sh -n ОС/Задание 3 - EV3/Разбор/код_с_комментариями/rootfs/etc/rcS: PASS (exit 0)
+
+rootfs/etc/rcK: canonical equality PASS
+original SHA256: 1128f3a1380bd6e90d04c20347eb67cb4dcc2e629d195999d6753a2863c99faf
+annotated SHA256: 228ec92ff024997fffab79e3b7712cd8d607e387074d983f7e62b31200431c07
+sh -n ОС/Задание 3 - EV3/Решение/rootfs/etc/rcK: PASS (exit 0)
+sh -n ОС/Задание 3 - EV3/Разбор/код_с_комментариями/rootfs/etc/rcK: PASS (exit 0)
+
+rootfs/etc/inittab: canonical equality PASS
+original SHA256: 9dc568268a0f034f773a92ddc6416c6694577d2e5dd056905085baa03f3219a4
+annotated SHA256: a5f34c1aaf6eb941e16c656664fc59eea085661c7c45f16bbf421f53ea9fc54f
+inittab: exactly 3 unchanged four-field entries; not a shell script, sh -n not applicable.
+

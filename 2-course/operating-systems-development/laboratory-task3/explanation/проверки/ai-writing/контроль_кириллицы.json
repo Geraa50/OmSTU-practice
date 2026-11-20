@@ -1,0 +1,43 @@
+{
+  "score": 9,
+  "label": "Minimal AI signals",
+  "issues": [
+    {
+      "type": "normalization-flag",
+      "text": "0 zero-width + 60 homoglyph swaps",
+      "severity": "critical",
+      "suggestion": "Text contains invisible/lookalike chars typical of AI-humanizer bypass tools. Re-type from your own keyboard."
+    }
+  ],
+  "stats": {
+    "wordCount": 13,
+    "tier1Count": 0,
+    "tier2Count": 0,
+    "tier2Clusters": 0,
+    "tier3Count": 0,
+    "tier3Flags": 0,
+    "patternCount": 1,
+    "contextMode": "technical",
+    "contextModeFallback": null,
+    "sourceMode": "plain",
+    "maskedFrontmatter": 0,
+    "maskedHtmlComments": 0,
+    "normalization": {
+      "zeroWidth": 0,
+      "homoglyph": 60,
+      "roleplay": 0
+    },
+    "quotedLines": 0,
+    "unmappedHighlights": 0,
+    "denseAIVocab": false,
+    "tier1Distinct": 0
+  },
+  "document_classification": "AI_ONLY",
+  "class_probabilities": {
+    "human": 0.686,
+    "mixed": 0.095,
+    "ai": 0.219
+  },
+  "confidence_category": "medium",
+  "highlight_sentence_for_ai": []
+}

@@ -1,0 +1,10 @@
+#!/bin/sh
+export PATH=/bin:/sbin
+
+mount -t tmpfs -o mode=1777 tmpfs /tmp || exit 1
+echo
+echo "Welcome to MiniOS! RESPECT!"
+uname -r
+echo "EV3 SD laboratory; USB serial shell: ttyGS0"
+echo "Use poweroff and wait until the brick is fully off before removing SD."
+echo

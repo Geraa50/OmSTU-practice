@@ -1,0 +1,41 @@
+Дата проверки: 2026-11-11
+Среда: WSL Ubuntu, компьютер x86_64. EV3 и SD не использованы.
+Команда: cd "/mnt/c/Users/Geraa/Desktop/пз/ОС/Задание 3 - EV3/Решение" && ./build/kernel-info-host
+Код завершения: 0
+
+Версия ядра: 6.6.87.2-microsoft-standard-WSL2
+Время работы: 699.45 с
+Процессов (снимок /proc): 40
+Смонтированные файловые системы:
+none -> /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2 (overlay; rw,nosuid,nodev,noatime,lowerdir=/modules,upperdir=/lib/modules/6.6.87.2-microsoft-standard-WSL2/rw/upper,workdir=/lib/modules/6.6.87.2-microsoft-standard-WSL2/rw/work,uuid=on)
+none -> /mnt/wsl (tmpfs; rw,relatime)
+drivers -> /usr/lib/wsl/drivers (9p; ro,nosuid,nodev,noatime,aname=drivers;fmask=222;dmask=222,cache=5,access=client,msize=65536,trans=fd,rfd=8,wfd=8)
+/dev/sdd -> / (ext4; rw,relatime,discard,errors=remount-ro,data=ordered)
+none -> /mnt/wslg (tmpfs; rw,relatime)
+/dev/sdd -> /mnt/wslg/distro (ext4; ro,relatime,discard,errors=remount-ro,data=ordered)
+none -> /usr/lib/wsl/lib (overlay; rw,nosuid,nodev,noatime,lowerdir=/gpu_lib_packaged:/gpu_lib_inbox,upperdir=/gpu_lib/rw/upper,workdir=/gpu_lib/rw/work,uuid=on)
+rootfs -> /init (rootfs; ro,size=7864516k,nr_inodes=1966129)
+none -> /dev (devtmpfs; rw,nosuid,relatime,size=7864516k,nr_inodes=1966129,mode=755)
+sysfs -> /sys (sysfs; rw,nosuid,nodev,noexec,noatime)
+proc -> /proc (proc; rw,nosuid,nodev,noexec,noatime)
+devpts -> /dev/pts (devpts; rw,nosuid,noexec,noatime,gid=5,mode=620,ptmxmode=000)
+none -> /run (tmpfs; rw,nosuid,nodev,mode=755)
+none -> /run/lock (tmpfs; rw,nosuid,nodev,noexec,noatime)
+none -> /run/shm (tmpfs; rw,nosuid,nodev,noatime)
+none -> /dev/shm (tmpfs; rw,nosuid,nodev,noatime)
+none -> /run/user (tmpfs; rw,nosuid,nodev,noexec,noatime,mode=755)
+binfmt_misc -> /proc/sys/fs/binfmt_misc (binfmt_misc; rw,relatime)
+cgroup2 -> /sys/fs/cgroup (cgroup2; rw,nosuid,nodev,noexec,relatime,nsdelegate)
+none -> /mnt/wslg/versions.txt (overlay; rw,relatime,lowerdir=/systemvhd,upperdir=/system/rw/upper,workdir=/system/rw/work,uuid=on)
+none -> /mnt/wslg/doc (overlay; rw,relatime,lowerdir=/systemvhd,upperdir=/system/rw/upper,workdir=/system/rw/work,uuid=on)
+none -> /tmp/.X11-unix (tmpfs; ro,relatime)
+C:\\ -> /mnt/c (9p; rw,noatime,aname=drvfs;path=C:\\;uid=1000;gid=1000;symlinkroot=/mnt/,cache=5,access=client,msize=65536,trans=fd,rfd=6,wfd=6)
+none -> /run/user (tmpfs; rw,relatime)
+hugetlbfs -> /dev/hugepages (hugetlbfs; rw,nosuid,nodev,relatime,pagesize=2M)
+mqueue -> /dev/mqueue (mqueue; rw,nosuid,nodev,noexec,relatime)
+debugfs -> /sys/kernel/debug (debugfs; rw,nosuid,nodev,noexec,relatime)
+tracefs -> /sys/kernel/tracing (tracefs; rw,nosuid,nodev,noexec,relatime)
+fusectl -> /sys/fs/fuse/connections (fusectl; rw,nosuid,nodev,noexec,relatime)
+configfs -> /sys/kernel/config (configfs; rw,nosuid,nodev,noexec,relatime)
+tmpfs -> /run/user/1000 (tmpfs; rw,nosuid,nodev,relatime,size=1573904k,nr_inodes=393476,mode=700,uid=1000,gid=1000)
+tmpfs -> /mnt/wslg/run/user/1000 (tmpfs; rw,nosuid,nodev,relatime,size=1573904k,nr_inodes=393476,mode=700,uid=1000,gid=1000)

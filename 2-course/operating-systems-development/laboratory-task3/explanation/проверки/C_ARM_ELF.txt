@@ -1,0 +1,60 @@
+Дата проверки: 2026-11-11
+Среда: WSL Ubuntu, компьютер x86_64. EV3 и SD не использованы.
+Команда: . /home/geraa/ev3-lab-work-20261111/tools/environment.sh && cd "/mnt/c/Users/Geraa/Desktop/пз/ОС/Задание 3 - EV3/Решение" && arm-linux-gcc --version && arm-linux-gcc -std=c11 -Wall -Wextra -Werror -Os -static -march=armv5te -marm -mfloat-abi=soft src/kernel-info.c -o build/kernel-info-arm && arm-linux-readelf -h -A -l build/kernel-info-arm
+Код завершения: 0
+
+arm-linux-gcc.br_real (Buildroot 2021.11-12449-g1bef613319) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           ARM
+  Version:                           0x1
+  Entry point address:               0x10898
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          92292 (bytes into file)
+  Flags:                             0x5000200, Version5 EABI, soft-float ABI
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         5
+  Size of section headers:           40 (bytes)
+  Number of section headers:         26
+  Section header string table index: 25
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  EXIDX          0x00e3f4 0x0001e3f4 0x0001e3f4 0x00008 0x00008 R   0x4
+  LOAD           0x000000 0x00010000 0x00010000 0x0e400 0x0e400 R E 0x1000
+  LOAD           0x00efa0 0x0001ffa0 0x0001ffa0 0x001a4 0x00920 RW  0x1000
+  GNU_STACK      0x000000 0x00000000 0x00000000 0x00000 0x00000 RW  0x10
+  GNU_RELRO      0x00efa0 0x0001ffa0 0x0001ffa0 0x00060 0x00060 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .ARM.exidx 
+   01     .init .text .fini .rodata .ARM.exidx .eh_frame 
+   02     .init_array .fini_array .data.rel.ro .got .data .bss 
+   03     
+   04     .init_array .fini_array .data.rel.ro .got 
+Attribute Section: aeabi
+File Attributes
+  Tag_CPU_name: "5TEJ"
+  Tag_CPU_arch: v5TEJ
+  Tag_ARM_ISA_use: Yes
+  Tag_THUMB_ISA_use: Thumb-2
+  Tag_ABI_PCS_wchar_t: 4
+  Tag_ABI_FP_rounding: Needed
+  Tag_ABI_FP_denormal: Needed
+  Tag_ABI_FP_exceptions: Needed
+  Tag_ABI_FP_number_model: IEEE 754
+  Tag_ABI_align_needed: 8-byte
+  Tag_ABI_enum_size: int
+  Tag_ABI_optimization_goals: Aggressive Speed

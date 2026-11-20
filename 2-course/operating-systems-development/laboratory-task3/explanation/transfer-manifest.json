@@ -1,0 +1,1562 @@
+{
+  "date": "2026-11-20",
+  "repository": "https://github.com/Geraa50/OmSTU-practice",
+  "path": "2-course/operating-systems-development/laboratory-task3",
+  "excluded": [
+    "__pycache__",
+    ".git metadata"
+  ],
+  "files": [
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/config/busybox.fragment",
+      "destination": "solution/config/busybox.fragment",
+      "sha256_original": "ee2042d12538d3be4896449029262d301cf0fdd8b2debf9ab83e92eb582e2a9a",
+      "sha256_published": "ee2042d12538d3be4896449029262d301cf0fdd8b2debf9ab83e92eb582e2a9a",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/config/ev3-lab.dts",
+      "destination": "solution/config/ev3-lab.dts",
+      "sha256_original": "9716544ef7aa812458def2933c460b9597f0965601e94f9fb1a807883bd992b6",
+      "sha256_published": "9716544ef7aa812458def2933c460b9597f0965601e94f9fb1a807883bd992b6",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/config/linux.fragment",
+      "destination": "solution/config/linux.fragment",
+      "sha256_original": "4e2dad77d4e87223be0fc570301926c148311b97c1f7aee3bfb490dbc046ec25",
+      "sha256_published": "4e2dad77d4e87223be0fc570301926c148311b97c1f7aee3bfb490dbc046ec25",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/config/sources.json",
+      "destination": "solution/config/sources.json",
+      "sha256_original": "a62660e0cf8941c7e3d6bdd973741858a245289188c4ad95ab54b427d5188514",
+      "sha256_published": "a62660e0cf8941c7e3d6bdd973741858a245289188c4ad95ab54b427d5188514",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/initramfs/init",
+      "destination": "solution/initramfs/init",
+      "sha256_original": "d6d839c68b2501da9ff7487e88d39c31d3b63f69f2e82efd30c24e3619f73f9d",
+      "sha256_published": "d6d839c68b2501da9ff7487e88d39c31d3b63f69f2e82efd30c24e3619f73f9d",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/Makefile",
+      "destination": "solution/Makefile",
+      "sha256_original": "68d23d666d2a6cb455136c9a22cfa2ba4c415f63d1c249dfd010954f05e396e8",
+      "sha256_published": "68d23d666d2a6cb455136c9a22cfa2ba4c415f63d1c249dfd010954f05e396e8",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/README.md",
+      "destination": "solution/README.md",
+      "sha256_original": "ca24bbd25e0d6d82d88b9b92544c0a59a1ad1bcb906634a5974d1d2655a8d6f0",
+      "sha256_published": "2c406b28ad95690fa03617274707ca71d82c21ce346667e345e4e94393e16452",
+      "navigation_adapted": true
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/rootfs/etc/ev3-lab-id",
+      "destination": "solution/rootfs/etc/ev3-lab-id",
+      "sha256_original": "1fe92778d0c659393bb381dcfeb06f8af6e7aa0969a37ec40d0ff7c2a8d7d5db",
+      "sha256_published": "1fe92778d0c659393bb381dcfeb06f8af6e7aa0969a37ec40d0ff7c2a8d7d5db",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/rootfs/etc/inittab",
+      "destination": "solution/rootfs/etc/inittab",
+      "sha256_original": "9dc568268a0f034f773a92ddc6416c6694577d2e5dd056905085baa03f3219a4",
+      "sha256_published": "9dc568268a0f034f773a92ddc6416c6694577d2e5dd056905085baa03f3219a4",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/rootfs/etc/rcK",
+      "destination": "solution/rootfs/etc/rcK",
+      "sha256_original": "1128f3a1380bd6e90d04c20347eb67cb4dcc2e629d195999d6753a2863c99faf",
+      "sha256_published": "1128f3a1380bd6e90d04c20347eb67cb4dcc2e629d195999d6753a2863c99faf",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/rootfs/etc/rcS",
+      "destination": "solution/rootfs/etc/rcS",
+      "sha256_original": "73668ffea33c018581d0bd3aef736a12167f59b29bd21ed2ba24dd7a2336c81e",
+      "sha256_published": "73668ffea33c018581d0bd3aef736a12167f59b29bd21ed2ba24dd7a2336c81e",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/scripts/check_output.py",
+      "destination": "solution/scripts/check_output.py",
+      "sha256_original": "4ebac74925a0f5451ef37f77b8817b3fee5186dd6160beaf7b3dd079ca373218",
+      "sha256_published": "4ebac74925a0f5451ef37f77b8817b3fee5186dd6160beaf7b3dd079ca373218",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/scripts/lab.py",
+      "destination": "solution/scripts/lab.py",
+      "sha256_original": "47686d1da5442fd7b01e4f6a4df4b30ecf3d78e94d448f6664c27e349ce9d126",
+      "sha256_published": "47686d1da5442fd7b01e4f6a4df4b30ecf3d78e94d448f6664c27e349ce9d126",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/scripts/make_ext4.sh",
+      "destination": "solution/scripts/make_ext4.sh",
+      "sha256_original": "629b4bff5e3dc243ddb9bd6c27ade56d363b3d8f4d8d14bf3b9afc466ca1d289",
+      "sha256_published": "629b4bff5e3dc243ddb9bd6c27ade56d363b3d8f4d8d14bf3b9afc466ca1d289",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/src/kernel-info.c",
+      "destination": "solution/src/kernel-info.c",
+      "sha256_original": "004aca3cbe92a701781caac99bb1ce0c2fbaa144e237fff8225fefc21e6b87e9",
+      "sha256_published": "004aca3cbe92a701781caac99bb1ce0c2fbaa144e237fff8225fefc21e6b87e9",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/tests/test_build_tools.py",
+      "destination": "solution/tests/test_build_tools.py",
+      "sha256_original": "6ab0d0b3b5b5cf3f3d01302c5fcbd07013cc67b2c373cbe7d0833ec3c1eb3d95",
+      "sha256_published": "6ab0d0b3b5b5cf3f3d01302c5fcbd07013cc67b2c373cbe7d0833ec3c1eb3d95",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/tests/test_dts_source.py",
+      "destination": "solution/tests/test_dts_source.py",
+      "sha256_original": "6c791c2eafe49e23b493ebf2a7d57f0d0345963ba3a9d138ecb1e82295fe84a2",
+      "sha256_published": "6c791c2eafe49e23b493ebf2a7d57f0d0345963ba3a9d138ecb1e82295fe84a2",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/tests/test_image_integrity.py",
+      "destination": "solution/tests/test_image_integrity.py",
+      "sha256_original": "d732a12f263a2e4123ed81e5d40250c256e09776f4b3ed5d284b033ed0e18096",
+      "sha256_published": "d732a12f263a2e4123ed81e5d40250c256e09776f4b3ed5d284b033ed0e18096",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/tests/test_kernel_info.py",
+      "destination": "solution/tests/test_kernel_info.py",
+      "sha256_original": "ae47b03f4b1eea11844de890bcef4a0a6368f5b4aed524f063c9652c70a9d343",
+      "sha256_published": "ae47b03f4b1eea11844de890bcef4a0a6368f5b4aed524f063c9652c70a9d343",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/ev3-lab-kit.zip",
+      "destination": "explanation/ev3-lab-kit.zip",
+      "sha256_original": "c220a55a63708d0cf2ce4b5c7bcb94f1ba1f86784218f918b1039c73ba663645",
+      "sha256_published": "c220a55a63708d0cf2ce4b5c7bcb94f1ba1f86784218f918b1039c73ba663645",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/ev3-lab-kit.zip.sha256",
+      "destination": "explanation/ev3-lab-kit.zip.sha256",
+      "sha256_original": "e5266196074bf23db405152f865752dd1ec961311c43097049ab3b0e0664bfbc",
+      "sha256_published": "e5266196074bf23db405152f865752dd1ec961311c43097049ab3b0e0664bfbc",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/README.md",
+      "destination": "explanation/README.md",
+      "sha256_original": "6d2b1bd4c50c22ee6ca0706cc8b8179c33df7cebd81d1de7d2a39a706c455e8e",
+      "sha256_published": "4dda1a8b48cb9bf0a464c83e28e2c7d720c5c69f3cf59adebf25d06daa199da3",
+      "navigation_adapted": true
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/reports/Безопасная загрузка Linux на EV3.md",
+      "destination": "explanation/reports/Безопасная загрузка Linux на EV3.md",
+      "sha256_original": "19b332ca198d265fe1ee8ea7c6719d5e02d1965d962f382a2cfd2116db1b5ef0",
+      "sha256_published": "19b332ca198d265fe1ee8ea7c6719d5e02d1965d962f382a2cfd2116db1b5ef0",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/assignment.txt",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/assignment.txt",
+      "sha256_original": "9dbf7bc2c05f20758b8c1a8bc161df6e81cdc58f4d57feaf55bfe701b954a4e0",
+      "sha256_published": "9dbf7bc2c05f20758b8c1a8bc161df6e81cdc58f4d57feaf55bfe701b954a4e0",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/boot_safety.md",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/boot_safety.md",
+      "sha256_original": "4223e607a49f0c0f6d8d4a7696930ef62870b459594def2acd0b91b435e47fd1",
+      "sha256_published": "4223e607a49f0c0f6d8d4a7696930ef62870b459594def2acd0b91b435e47fd1",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/hardware_developer_kit.txt",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/hardware_developer_kit.txt",
+      "sha256_original": "c31560cae19748ab5b57dd51295fe30b365489d71488ab30a0ce957c6a8ad1be",
+      "sha256_published": "c31560cae19748ab5b57dd51295fe30b365489d71488ab30a0ce957c6a8ad1be",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/hardware_developer_kit_page20.png",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/hardware_developer_kit_page20.png",
+      "sha256_original": "590f706ac54ae4a03ea4b38a9132724b422f0ff645bbe89b3c798cb89c1bf9ef",
+      "sha256_published": "590f706ac54ae4a03ea4b38a9132724b422f0ff645bbe89b3c798cb89c1bf9ef",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/hardware_developer_kit_page22.png",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/hardware_developer_kit_page22.png",
+      "sha256_original": "0a3f185a56e8eb03ef1995d11aeef16458a71bbe56b81fdedf0c474a85abe02c",
+      "sha256_published": "0a3f185a56e8eb03ef1995d11aeef16458a71bbe56b81fdedf0c474a85abe02c",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/hardware_developer_kit_page4.png",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/hardware_developer_kit_page4.png",
+      "sha256_original": "acbc7069000f504199a19ab28026b9f27787e20081f8f1a5252fe292c92733b1",
+      "sha256_published": "acbc7069000f504199a19ab28026b9f27787e20081f8f1a5252fe292c92733b1",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/kernel_platform.md",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/kernel_platform.md",
+      "sha256_original": "305d5b7cf0eb64a1445fe2cbf0dae32119d9b1d5fed51ef68ca6819026617eb3",
+      "sha256_published": "305d5b7cf0eb64a1445fe2cbf0dae32119d9b1d5fed51ef68ca6819026617eb3",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit.txt",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit.txt",
+      "sha256_original": "5c4e55e0c94e1080cf44a8ecec8c219b6b56b16d6259f18137c910c3e1e210b7",
+      "sha256_published": "5c4e55e0c94e1080cf44a8ecec8c219b6b56b16d6259f18137c910c3e1e210b7",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit_page102.png",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit_page102.png",
+      "sha256_original": "dcd9ddabae9df1411b52bb666de16321a4a306a7af9eca17c20c86a876a41b0e",
+      "sha256_published": "dcd9ddabae9df1411b52bb666de16321a4a306a7af9eca17c20c86a876a41b0e",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit_page4.png",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit_page4.png",
+      "sha256_original": "879df72a468fae63464d4020a4ee478059a8ef0432cc68dfc93d1143bd9050b4",
+      "sha256_published": "879df72a468fae63464d4020a4ee478059a8ef0432cc68dfc93d1143bd9050b4",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit_page9.png",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit_page9.png",
+      "sha256_original": "a71f2d68ed39b3a696b10ec5880b9543ce12431d3f5d23134124089a39613908",
+      "sha256_published": "a71f2d68ed39b3a696b10ec5880b9543ce12431d3f5d23134124089a39613908",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/research_notes/Безопасная загрузка Linux на EV3/local_materials.md",
+      "destination": "explanation/research_notes/Безопасная загрузка Linux на EV3/local_materials.md",
+      "sha256_original": "629475add68a20e95881072f109ed249ea8d0ff509e30b841716ec09fb087c24",
+      "sha256_published": "629475add68a20e95881072f109ed249ea8d0ff509e30b841716ec09fb087c24",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/КОД_C.md",
+      "destination": "explanation/КОД_C.md",
+      "sha256_original": "beef7193cef7dd81e3be5941e5a2c128a58db1511f4094b60970ce5a1b1efb3d",
+      "sha256_published": "beef7193cef7dd81e3be5941e5a2c128a58db1511f4094b60970ce5a1b1efb3d",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/код_с_комментариями/initramfs/init",
+      "destination": "explanation/код_с_комментариями/initramfs/init",
+      "sha256_original": "96f670dd37594799bcc869b7057e2951fdfc5d823052a95304f55f1dbb17cf96",
+      "sha256_published": "96f670dd37594799bcc869b7057e2951fdfc5d823052a95304f55f1dbb17cf96",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/код_с_комментариями/kernel-info.c",
+      "destination": "explanation/код_с_комментариями/kernel-info.c",
+      "sha256_original": "1ba43b152d43ff3e77739d5ef373798714c7612af1537c46f7faaf9ac173f7b5",
+      "sha256_published": "1ba43b152d43ff3e77739d5ef373798714c7612af1537c46f7faaf9ac173f7b5",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/код_с_комментариями/rootfs/etc/inittab",
+      "destination": "explanation/код_с_комментариями/rootfs/etc/inittab",
+      "sha256_original": "a5f34c1aaf6eb941e16c656664fc59eea085661c7c45f16bbf421f53ea9fc54f",
+      "sha256_published": "a5f34c1aaf6eb941e16c656664fc59eea085661c7c45f16bbf421f53ea9fc54f",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/код_с_комментариями/rootfs/etc/rcK",
+      "destination": "explanation/код_с_комментариями/rootfs/etc/rcK",
+      "sha256_original": "228ec92ff024997fffab79e3b7712cd8d607e387074d983f7e62b31200431c07",
+      "sha256_published": "228ec92ff024997fffab79e3b7712cd8d607e387074d983f7e62b31200431c07",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/код_с_комментариями/rootfs/etc/rcS",
+      "destination": "explanation/код_с_комментариями/rootfs/etc/rcS",
+      "sha256_original": "c4a2e094c4cf94ebb8f3e39527847e8d5ffa5b763e71c88de4a6e950bce354c2",
+      "sha256_published": "c4a2e094c4cf94ebb8f3e39527847e8d5ffa5b763e71c88de4a6e950bce354c2",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/НОВЫЙ_ЧАТ.md",
+      "destination": "explanation/НОВЫЙ_ЧАТ.md",
+      "sha256_original": "e8a68f0449e2e6983723435a22e2a9f97b0d1167a712a865ab93953ca702380a",
+      "sha256_published": "251d202ebb4e3c0fff0476defa7104900f57802c62d9d912d51fe1ec186e9fca",
+      "navigation_adapted": true
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/ПОДГОТОВКА_К_СДАЧЕ.md",
+      "destination": "explanation/ПОДГОТОВКА_К_СДАЧЕ.md",
+      "sha256_original": "801f01c54e4a5d636ec0eda2ac91285fc52ea595ce785464d017ee95ad505152",
+      "sha256_published": "801f01c54e4a5d636ec0eda2ac91285fc52ea595ce785464d017ee95ad505152",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/ПОШАГОВО.md",
+      "destination": "explanation/ПОШАГОВО.md",
+      "sha256_original": "b0e52bfe3c302f468c3aef85c2ca15485fa1e41d9b0f250c8a21150cd016a752",
+      "sha256_published": "b0e52bfe3c302f468c3aef85c2ca15485fa1e41d9b0f250c8a21150cd016a752",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/README.json",
+      "destination": "explanation/проверки/ai-writing/README.json",
+      "sha256_original": "f1932278f3b85c3d4501588a81f95c61d34f1cb73e41ceb4bcfd36138f582fd7",
+      "sha256_published": "f1932278f3b85c3d4501588a81f95c61d34f1cb73e41ceb4bcfd36138f582fd7",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/summary.json",
+      "destination": "explanation/проверки/ai-writing/summary.json",
+      "sha256_original": "bbdb571d1cc4f21953430e6ca0cfbf7a5adef39a321c5595a557f3762bd85e84",
+      "sha256_published": "bbdb571d1cc4f21953430e6ca0cfbf7a5adef39a321c5595a557f3762bd85e84",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/КОД_C.json",
+      "destination": "explanation/проверки/ai-writing/КОД_C.json",
+      "sha256_original": "d28874556c1d5e909f152857dcd504a61ddbdf65a53d3796b40d0efbaeebf2f4",
+      "sha256_published": "d28874556c1d5e909f152857dcd504a61ddbdf65a53d3796b40d0efbaeebf2f4",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/контроль_кириллицы.json",
+      "destination": "explanation/проверки/ai-writing/контроль_кириллицы.json",
+      "sha256_original": "2c73be26d51d06c3ea3c62cb939b2f27b5eab53cfb4c66f3b9d5bc3d27b213fc",
+      "sha256_published": "2c73be26d51d06c3ea3c62cb939b2f27b5eab53cfb4c66f3b9d5bc3d27b213fc",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/НОВЫЙ_ЧАТ.json",
+      "destination": "explanation/проверки/ai-writing/НОВЫЙ_ЧАТ.json",
+      "sha256_original": "74d7e566a3b11823a95fa12cca53df5e2260d341464853a925413d3e616bba53",
+      "sha256_published": "74d7e566a3b11823a95fa12cca53df5e2260d341464853a925413d3e616bba53",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/ПОДГОТОВКА_К_СДАЧЕ.json",
+      "destination": "explanation/проверки/ai-writing/ПОДГОТОВКА_К_СДАЧЕ.json",
+      "sha256_original": "6f6f7aa6f19104c0c5a8c1f36cc30b5afa7aa7fd2edb67c6def2df12696afd09",
+      "sha256_published": "6f6f7aa6f19104c0c5a8c1f36cc30b5afa7aa7fd2edb67c6def2df12696afd09",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/ПОШАГОВО.json",
+      "destination": "explanation/проверки/ai-writing/ПОШАГОВО.json",
+      "sha256_original": "2adde59cfb2d201c638f4c5c59b46145e3d26bb87d9a1149a7007edfce4c3e18",
+      "sha256_published": "2adde59cfb2d201c638f4c5c59b46145e3d26bb87d9a1149a7007edfce4c3e18",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/СОСТОЯНИЕ.json",
+      "destination": "explanation/проверки/ai-writing/СОСТОЯНИЕ.json",
+      "sha256_original": "1aa047ea2565838c1fa093b08ecd0c44195a5aac32171157e11b5f7ea164768a",
+      "sha256_published": "1aa047ea2565838c1fa093b08ecd0c44195a5aac32171157e11b5f7ea164768a",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing/УСЛОВИЕ.json",
+      "destination": "explanation/проверки/ai-writing/УСЛОВИЕ.json",
+      "sha256_original": "ac1223d27b79fff48749f5df2f06283ffc03b9d4fd1701e93605ec3d13acf8f0",
+      "sha256_published": "ac1223d27b79fff48749f5df2f06283ffc03b9d4fd1701e93605ec3d13acf8f0",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/handoff.json",
+      "destination": "explanation/проверки/ai-writing-final/handoff.json",
+      "sha256_original": "126afacbd57beeecc7301d6c27136aed88f245431c04eaf5d2ec24d7d32a43bc",
+      "sha256_published": "126afacbd57beeecc7301d6c27136aed88f245431c04eaf5d2ec24d7d32a43bc",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/README.json",
+      "destination": "explanation/проверки/ai-writing-final/README.json",
+      "sha256_original": "b78a05038d676af66a20d1131d370af9972a6874c2ef1add90fade59b73f0bcb",
+      "sha256_published": "b78a05038d676af66a20d1131d370af9972a6874c2ef1add90fade59b73f0bcb",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/summary.json",
+      "destination": "explanation/проверки/ai-writing-final/summary.json",
+      "sha256_original": "8ec14ca2f30fc294cac28a5cc037d3d2ccb8e69b3cccc8b5537614cda2891e89",
+      "sha256_published": "8ec14ca2f30fc294cac28a5cc037d3d2ccb8e69b3cccc8b5537614cda2891e89",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/КОД_C.json",
+      "destination": "explanation/проверки/ai-writing-final/КОД_C.json",
+      "sha256_original": "d28874556c1d5e909f152857dcd504a61ddbdf65a53d3796b40d0efbaeebf2f4",
+      "sha256_published": "d28874556c1d5e909f152857dcd504a61ddbdf65a53d3796b40d0efbaeebf2f4",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/НОВЫЙ_ЧАТ.json",
+      "destination": "explanation/проверки/ai-writing-final/НОВЫЙ_ЧАТ.json",
+      "sha256_original": "235110e7671b79c4d5315905b68157b6037a6c1625d9ce84e50d9276f85e7a62",
+      "sha256_published": "235110e7671b79c4d5315905b68157b6037a6c1625d9ce84e50d9276f85e7a62",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/ПОДГОТОВКА_К_СДАЧЕ.json",
+      "destination": "explanation/проверки/ai-writing-final/ПОДГОТОВКА_К_СДАЧЕ.json",
+      "sha256_original": "6f6f7aa6f19104c0c5a8c1f36cc30b5afa7aa7fd2edb67c6def2df12696afd09",
+      "sha256_published": "6f6f7aa6f19104c0c5a8c1f36cc30b5afa7aa7fd2edb67c6def2df12696afd09",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/ПОШАГОВО.json",
+      "destination": "explanation/проверки/ai-writing-final/ПОШАГОВО.json",
+      "sha256_original": "55bc3f56c048a0bd4d9cd0680f258748bb0314350e0a8175f2896b1c8872bb01",
+      "sha256_published": "55bc3f56c048a0bd4d9cd0680f258748bb0314350e0a8175f2896b1c8872bb01",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/Решение_README.json",
+      "destination": "explanation/проверки/ai-writing-final/Решение_README.json",
+      "sha256_original": "6231cdd62e951d81c2c1ff89e43fafa9c0108d61901bbd8c8fbc8f073454ae75",
+      "sha256_published": "6231cdd62e951d81c2c1ff89e43fafa9c0108d61901bbd8c8fbc8f073454ae75",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/СБОРКА_И_ЗАГРУЗКА.json",
+      "destination": "explanation/проверки/ai-writing-final/СБОРКА_И_ЗАГРУЗКА.json",
+      "sha256_original": "df4a488f8a977e13c390be217c109d3785518a4adb03cc8a5a1bb13790c58964",
+      "sha256_published": "df4a488f8a977e13c390be217c109d3785518a4adb03cc8a5a1bb13790c58964",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/СОСТОЯНИЕ.json",
+      "destination": "explanation/проверки/ai-writing-final/СОСТОЯНИЕ.json",
+      "sha256_original": "1816ff38ad41ed77e7c69dd98af4d8ec4bb9bc4f690b25135ca2e70a2945951d",
+      "sha256_published": "1816ff38ad41ed77e7c69dd98af4d8ec4bb9bc4f690b25135ca2e70a2945951d",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/ai-writing-final/УСЛОВИЕ.json",
+      "destination": "explanation/проверки/ai-writing-final/УСЛОВИЕ.json",
+      "sha256_original": "ac1223d27b79fff48749f5df2f06283ffc03b9d4fd1701e93605ec3d13acf8f0",
+      "sha256_published": "ac1223d27b79fff48749f5df2f06283ffc03b9d4fd1701e93605ec3d13acf8f0",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/AI_проверка.md",
+      "destination": "explanation/проверки/AI_проверка.md",
+      "sha256_original": "41639e083bd7a999cc7260f88a7bcb53653bb64ee2fe0a9dc872d8188cc02425",
+      "sha256_published": "41639e083bd7a999cc7260f88a7bcb53653bb64ee2fe0a9dc872d8188cc02425",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/audit-final-strong.log",
+      "destination": "explanation/проверки/audit-final-strong.log",
+      "sha256_original": "8e7ff5082f6d3fd2a226b167d251ba2cb2de260269a9840e188b5979c1347b8a",
+      "sha256_published": "8e7ff5082f6d3fd2a226b167d251ba2cb2de260269a9840e188b5979c1347b8a",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/busybox-final.log",
+      "destination": "explanation/проверки/busybox-final.log",
+      "sha256_original": "9bee4c3a2fd959df64c273a774fa2970836bd08951a52d3fd990eefee7e498de",
+      "sha256_published": "9bee4c3a2fd959df64c273a774fa2970836bd08951a52d3fd990eefee7e498de",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/c-arm-final.log",
+      "destination": "explanation/проверки/c-arm-final.log",
+      "sha256_original": "8942b6bcb6f551bac08e74d4b6240faaa992090d1052ac3981c60aab6a842b7e",
+      "sha256_published": "8942b6bcb6f551bac08e74d4b6240faaa992090d1052ac3981c60aab6a842b7e",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/C_ARM_ELF.txt",
+      "destination": "explanation/проверки/C_ARM_ELF.txt",
+      "sha256_original": "4493336dd3dbaa412a4c4acccd437195b02496c4155e59b8896febb7f293848d",
+      "sha256_published": "4493336dd3dbaa412a4c4acccd437195b02496c4155e59b8896febb7f293848d",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/C_вывод_WSL.txt",
+      "destination": "explanation/проверки/C_вывод_WSL.txt",
+      "sha256_original": "04e7594c30148f60c3cbf809755f57f86fbbed7c8c370f6500d284b99d9690a2",
+      "sha256_published": "04e7594c30148f60c3cbf809755f57f86fbbed7c8c370f6500d284b99d9690a2",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/C_тесты.txt",
+      "destination": "explanation/проверки/C_тесты.txt",
+      "sha256_original": "e297503221925f3dc204f94146e2f260af99e6c0a83071a855d0b5f5f06d2082",
+      "sha256_published": "e297503221925f3dc204f94146e2f260af99e6c0a83071a855d0b5f5f06d2082",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/image-final.log",
+      "destination": "explanation/проверки/image-final.log",
+      "sha256_original": "1a4c7b02bc9254415266b9ac02ef9ccf48054dd682aa3468af3da2f92ddb8abb",
+      "sha256_published": "1a4c7b02bc9254415266b9ac02ef9ccf48054dd682aa3468af3da2f92ddb8abb",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/kernel-final.log",
+      "destination": "explanation/проверки/kernel-final.log",
+      "sha256_original": "a4b4cbee955f402dbbae9fa42b79996a58695be0a95ff5be40e2935e3a1b28b9",
+      "sha256_published": "a4b4cbee955f402dbbae9fa42b79996a58695be0a95ff5be40e2935e3a1b28b9",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/sources-final.log",
+      "destination": "explanation/проверки/sources-final.log",
+      "sha256_original": "852c1417d8204b2942592f9dada7633e25580b38de06521aca3a1d3c3b86d54b",
+      "sha256_published": "852c1417d8204b2942592f9dada7633e25580b38de06521aca3a1d3c3b86d54b",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/tests-final-all.log",
+      "destination": "explanation/проверки/tests-final-all.log",
+      "sha256_original": "291c40ae3a7f6305a3cbcf9b5dfd33977044cc28b1fb4353b5db2c450eb107e7",
+      "sha256_published": "291c40ae3a7f6305a3cbcf9b5dfd33977044cc28b1fb4353b5db2c450eb107e7",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/uboot-attempt.log",
+      "destination": "explanation/проверки/uboot-attempt.log",
+      "sha256_original": "874f6ac8ac6b0b5ca2f5612e93717889709b4f735481e054bdcbd9eae5b55a83",
+      "sha256_published": "874f6ac8ac6b0b5ca2f5612e93717889709b4f735481e054bdcbd9eae5b55a83",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/Архив.json",
+      "destination": "explanation/проверки/Архив.json",
+      "sha256_original": "125cfe9404648819e695a855395b91cf21bd85aa329ac3fad6af779c84f02b39",
+      "sha256_published": "125cfe9404648819e695a855395b91cf21bd85aa329ac3fad6af779c84f02b39",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/Исходники_SHA256.json",
+      "destination": "explanation/проверки/Исходники_SHA256.json",
+      "sha256_original": "6a2f0754417c423a46878965362ce690252c7f8e58114c60dfe60b4b494cc272",
+      "sha256_published": "6a2f0754417c423a46878965362ce690252c7f8e58114c60dfe60b4b494cc272",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/Итог.json",
+      "destination": "explanation/проверки/Итог.json",
+      "sha256_original": "12b866b674547dc6f10cda189225056c0130caf2aff5f6bff74b9519ca9ca324",
+      "sha256_published": "12b866b674547dc6f10cda189225056c0130caf2aff5f6bff74b9519ca9ca324",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/проверки/Комментарии_загрузка.txt",
+      "destination": "explanation/проверки/Комментарии_загрузка.txt",
+      "sha256_original": "74b3f044db49d898eecde5c73b87fd0a5f23f0cf5d9091bf9163e138d5501f4c",
+      "sha256_published": "74b3f044db49d898eecde5c73b87fd0a5f23f0cf5d9091bf9163e138d5501f4c",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/СБОРКА_И_ЗАГРУЗКА.md",
+      "destination": "explanation/СБОРКА_И_ЗАГРУЗКА.md",
+      "sha256_original": "a337c151e0b83e64ad9727718c2dd51e633eefa8b14926dc91852397fb0f9900",
+      "sha256_published": "a337c151e0b83e64ad9727718c2dd51e633eefa8b14926dc91852397fb0f9900",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/СОСТОЯНИЕ.md",
+      "destination": "explanation/СОСТОЯНИЕ.md",
+      "sha256_original": "a096b977606ede3072d313c10079b85fc077f19709d9c093329df55829a93dfe",
+      "sha256_published": "a096b977606ede3072d313c10079b85fc077f19709d9c093329df55829a93dfe",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Разбор/УСЛОВИЕ.md",
+      "destination": "explanation/УСЛОВИЕ.md",
+      "sha256_original": "14ae2c485c254f807ccfe5ac2569f3f674810b9f7b8c629303f7687a48a6ce93",
+      "sha256_published": "14ae2c485c254f807ccfe5ac2569f3f674810b9f7b8c629303f7687a48a6ce93",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/3/hardware_developer_kit.pdf",
+      "destination": "explanation/assignment/hardware_developer_kit.pdf",
+      "sha256_original": "bee525e2c8fdd5a03acd3f95ab9f032ea0912e90d614a41af6940bbcdd0788e4",
+      "sha256_published": "bee525e2c8fdd5a03acd3f95ab9f032ea0912e90d614a41af6940bbcdd0788e4",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit.pdf",
+      "destination": "explanation/assignment/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit.pdf",
+      "sha256_original": "2333bfb358ff38ff35e437f21e5890f54f6d3365356732457f563f3ecabfed53",
+      "sha256_published": "2333bfb358ff38ff35e437f21e5890f54f6d3365356732457f563f3ecabfed53",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/3/Загрузка-ядра-Linux-ПМиФИ-ОмГТУ-wiki.pmifi.ru.mhtml",
+      "destination": "explanation/assignment/Загрузка-ядра-Linux-ПМиФИ-ОмГТУ-wiki.pmifi.ru.mhtml",
+      "sha256_original": "00da7d46e62b56a6950b1475a5ba793db5bf41fddfbe38d8ba6b051a96a26160",
+      "sha256_published": "00da7d46e62b56a6950b1475a5ba793db5bf41fddfbe38d8ba6b051a96a26160",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".memory-bank/index.md",
+      "destination": "explanation/context/.memory-bank/index.md",
+      "sha256_original": "1e8a6bb8c063aa2aa95db1a24561afc181653a95419fbdbc8763f37a3b7d2896",
+      "sha256_published": "1e8a6bb8c063aa2aa95db1a24561afc181653a95419fbdbc8763f37a3b7d2896",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/android.md",
+      "destination": "explanation/context/.claude/agents/android.md",
+      "sha256_original": "0f00a2385f1068116384ba250b004d9b0ac9a18e879cfe2344cec754a749dd80",
+      "sha256_published": "0f00a2385f1068116384ba250b004d9b0ac9a18e879cfe2344cec754a749dd80",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/backend.md",
+      "destination": "explanation/context/.claude/agents/backend.md",
+      "sha256_original": "32af33ec5ab6bdc093d0fa79eb3555a4e12ab0f76cd4df103dfb2c0f7880f626",
+      "sha256_published": "32af33ec5ab6bdc093d0fa79eb3555a4e12ab0f76cd4df103dfb2c0f7880f626",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/debugger.md",
+      "destination": "explanation/context/.claude/agents/debugger.md",
+      "sha256_original": "6976db76073fa4a07ebaa90b2903fedb2b0604459edb530855c5b096e8abbb3e",
+      "sha256_published": "6976db76073fa4a07ebaa90b2903fedb2b0604459edb530855c5b096e8abbb3e",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/design-reader.md",
+      "destination": "explanation/context/.claude/agents/design-reader.md",
+      "sha256_original": "bc8412d98eb50a5c97adaad57471e64507d7cafe9b47fc5e4c3ff73db1c41c7c",
+      "sha256_published": "bc8412d98eb50a5c97adaad57471e64507d7cafe9b47fc5e4c3ff73db1c41c7c",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/devops.md",
+      "destination": "explanation/context/.claude/agents/devops.md",
+      "sha256_original": "4873c29560ccf7d2a3b8b41fc31e72dca2244cae8f8da4801569d4b47b2635e5",
+      "sha256_published": "4873c29560ccf7d2a3b8b41fc31e72dca2244cae8f8da4801569d4b47b2635e5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/flutter.md",
+      "destination": "explanation/context/.claude/agents/flutter.md",
+      "sha256_original": "da9423d70205f70b65bf9f3acf570b4a812a05708ca68509fe46cb2a1956f805",
+      "sha256_published": "da9423d70205f70b65bf9f3acf570b4a812a05708ca68509fe46cb2a1956f805",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/frontend.md",
+      "destination": "explanation/context/.claude/agents/frontend.md",
+      "sha256_original": "7cbff3c2e3ffe0b679172253b6f77b9756f2ffabf602f85bfef158d2ce287d5f",
+      "sha256_published": "7cbff3c2e3ffe0b679172253b6f77b9756f2ffabf602f85bfef158d2ce287d5f",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/ios.md",
+      "destination": "explanation/context/.claude/agents/ios.md",
+      "sha256_original": "d61caa596f634b2dc12d54d7d4e1078b5c6b7a3c5f69bc6852b9a9ea042712de",
+      "sha256_published": "d61caa596f634b2dc12d54d7d4e1078b5c6b7a3c5f69bc6852b9a9ea042712de",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/mobile.md",
+      "destination": "explanation/context/.claude/agents/mobile.md",
+      "sha256_original": "d91d3f550735c7db83740691c677ec29df05734ff1f53c0f73b5d750e6585017",
+      "sha256_published": "d91d3f550735c7db83740691c677ec29df05734ff1f53c0f73b5d750e6585017",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/node-ts.md",
+      "destination": "explanation/context/.claude/agents/node-ts.md",
+      "sha256_original": "0ca7cf16a9ccbb8c3ea8a161eea34208314e976e79df4e6822f714af2137c523",
+      "sha256_published": "0ca7cf16a9ccbb8c3ea8a161eea34208314e976e79df4e6822f714af2137c523",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/planner.md",
+      "destination": "explanation/context/.claude/agents/planner.md",
+      "sha256_original": "db9f101db8a2df942574598c171970f845c00375f0889bd33bd3f24b1d4e4561",
+      "sha256_published": "db9f101db8a2df942574598c171970f845c00375f0889bd33bd3f24b1d4e4561",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/python-fastapi.md",
+      "destination": "explanation/context/.claude/agents/python-fastapi.md",
+      "sha256_original": "bc4908a37820025201936f8054eeaaeb62b7471eef6cbe76bbdc3f19e800dfe1",
+      "sha256_published": "bc4908a37820025201936f8054eeaaeb62b7471eef6cbe76bbdc3f19e800dfe1",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/react-ts.md",
+      "destination": "explanation/context/.claude/agents/react-ts.md",
+      "sha256_original": "f507dd9b909360f21c86989dc5944d70eb3040921a17a9e736a429fafef10931",
+      "sha256_published": "f507dd9b909360f21c86989dc5944d70eb3040921a17a9e736a429fafef10931",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/reviewer.md",
+      "destination": "explanation/context/.claude/agents/reviewer.md",
+      "sha256_original": "f45afed10547b85adc4f79bd0e877e05d12467ab9d1c85771153a8b75d201971",
+      "sha256_published": "f45afed10547b85adc4f79bd0e877e05d12467ab9d1c85771153a8b75d201971",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/skeptic.md",
+      "destination": "explanation/context/.claude/agents/skeptic.md",
+      "sha256_original": "61ff1bc4ab9776254a6ac3d2e5e1ee147b6532dfdc23add1c87bea36dd2263f4",
+      "sha256_published": "61ff1bc4ab9776254a6ac3d2e5e1ee147b6532dfdc23add1c87bea36dd2263f4",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/terraform-yandex.md",
+      "destination": "explanation/context/.claude/agents/terraform-yandex.md",
+      "sha256_original": "fa585b19b23ebea3f425881e5f62ed37fcc3cd469c48d1a230ea285dad78fdb5",
+      "sha256_published": "fa585b19b23ebea3f425881e5f62ed37fcc3cd469c48d1a230ea285dad78fdb5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/agents/visual-critic.md",
+      "destination": "explanation/context/.claude/agents/visual-critic.md",
+      "sha256_original": "9f83e618ea9c0c058be2b3883aedb498fb461d0677c74d49ec5be01a0af501c5",
+      "sha256_published": "9f83e618ea9c0c058be2b3883aedb498fb461d0677c74d49ec5be01a0af501c5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/design-gate.json.example",
+      "destination": "explanation/context/.claude/design-gate.json.example",
+      "sha256_original": "9fc50986132081a88f2b83d1cbf99658233bc662e9dddeb2a49663bfcd736832",
+      "sha256_published": "9fc50986132081a88f2b83d1cbf99658233bc662e9dddeb2a49663bfcd736832",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/hooks/test-gate.sh",
+      "destination": "explanation/context/.claude/hooks/test-gate.sh",
+      "sha256_original": "e4f57d46e56ad3b9162e27bd4bf8723ba7a64053b50b6bd01105799653fc1bb8",
+      "sha256_published": "e4f57d46e56ad3b9162e27bd4bf8723ba7a64053b50b6bd01105799653fc1bb8",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/hooks/visual-gate.sh",
+      "destination": "explanation/context/.claude/hooks/visual-gate.sh",
+      "sha256_original": "71901e65b775888654e2113b9312d654126061da8735d9b2c84aeb23ab19fd6f",
+      "sha256_published": "71901e65b775888654e2113b9312d654126061da8735d9b2c84aeb23ab19fd6f",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/settings.json",
+      "destination": "explanation/context/.claude/settings.json",
+      "sha256_original": "479c4226560814863a916de083310653a79d7b0bb246b88b745520b0516a4f49",
+      "sha256_published": "479c4226560814863a916de083310653a79d7b0bb246b88b745520b0516a4f49",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/skills/build/SKILL.md",
+      "destination": "explanation/context/.claude/skills/build/SKILL.md",
+      "sha256_original": "e10c388f2e00429c4bfead0457d5016dcbd11c3763eadcce3a5ce7f4dac43f45",
+      "sha256_published": "e10c388f2e00429c4bfead0457d5016dcbd11c3763eadcce3a5ce7f4dac43f45",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/skills/debug/SKILL.md",
+      "destination": "explanation/context/.claude/skills/debug/SKILL.md",
+      "sha256_original": "e21ec498b1f5e6bf5de2a3b530089dc283574ec97698218ccf95c20644d77d1e",
+      "sha256_published": "e21ec498b1f5e6bf5de2a3b530089dc283574ec97698218ccf95c20644d77d1e",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/skills/design-cover/SKILL.md",
+      "destination": "explanation/context/.claude/skills/design-cover/SKILL.md",
+      "sha256_original": "57aaa6b01e22c62df81ebd0f64f294ff1b2b8e88b77bbf65783727d780b3be0b",
+      "sha256_published": "57aaa6b01e22c62df81ebd0f64f294ff1b2b8e88b77bbf65783727d780b3be0b",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/skills/plan/SKILL.md",
+      "destination": "explanation/context/.claude/skills/plan/SKILL.md",
+      "sha256_original": "0d0e0d0a836bd27ee527f0a4b3494457fe90c29ab8c254b6faf4ffc0adb9b1f0",
+      "sha256_published": "0d0e0d0a836bd27ee527f0a4b3494457fe90c29ab8c254b6faf4ffc0adb9b1f0",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/skills/review/SKILL.md",
+      "destination": "explanation/context/.claude/skills/review/SKILL.md",
+      "sha256_original": "9975c22153b66ada7aa1e5c7caacf277cd986f58dfe571a876a7046895fc55a7",
+      "sha256_published": "9975c22153b66ada7aa1e5c7caacf277cd986f58dfe571a876a7046895fc55a7",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".claude/skills/visual-verify/SKILL.md",
+      "destination": "explanation/context/.claude/skills/visual-verify/SKILL.md",
+      "sha256_original": "5480832e2b291a07aba0511600ab04242ad3b7455dfc7282b2def09284ca80b5",
+      "sha256_published": "5480832e2b291a07aba0511600ab04242ad3b7455dfc7282b2def09284ca80b5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".agents/skills/build/SKILL.md",
+      "destination": "explanation/context/.agents/skills/build/SKILL.md",
+      "sha256_original": "fd39786fcc19ca820adb82061191f21a3bf3fa7cfeb53572e8bb7bf1347966d1",
+      "sha256_published": "fd39786fcc19ca820adb82061191f21a3bf3fa7cfeb53572e8bb7bf1347966d1",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".agents/skills/debug/SKILL.md",
+      "destination": "explanation/context/.agents/skills/debug/SKILL.md",
+      "sha256_original": "54df66a458c6b5db92621676282e3b7a5829aa68ad5516f120cb74cc117a02bf",
+      "sha256_published": "54df66a458c6b5db92621676282e3b7a5829aa68ad5516f120cb74cc117a02bf",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".agents/skills/design-cover/SKILL.md",
+      "destination": "explanation/context/.agents/skills/design-cover/SKILL.md",
+      "sha256_original": "04812e13974c8d0d59c0d7824ec2fdac76c67a02afa6a92c3621601830989a20",
+      "sha256_published": "04812e13974c8d0d59c0d7824ec2fdac76c67a02afa6a92c3621601830989a20",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".agents/skills/plan/SKILL.md",
+      "destination": "explanation/context/.agents/skills/plan/SKILL.md",
+      "sha256_original": "b11c8228bd7c9115bfc155e3901d231da2accad0ef8cb9f2d629192a8c740741",
+      "sha256_published": "b11c8228bd7c9115bfc155e3901d231da2accad0ef8cb9f2d629192a8c740741",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".agents/skills/review/SKILL.md",
+      "destination": "explanation/context/.agents/skills/review/SKILL.md",
+      "sha256_original": "286da5b0c58466e808cc65dc2cecea43ccae3f87b581bc678f36a3642f5cd748",
+      "sha256_published": "286da5b0c58466e808cc65dc2cecea43ccae3f87b581bc678f36a3642f5cd748",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".agents/skills/visual-verify/SKILL.md",
+      "destination": "explanation/context/.agents/skills/visual-verify/SKILL.md",
+      "sha256_original": "08eacccc7ba1f6d73b7e81a112d2ff8005e199d4401058a5567f34306e58bbe2",
+      "sha256_published": "08eacccc7ba1f6d73b7e81a112d2ff8005e199d4401058a5567f34306e58bbe2",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/INSTALLATION.md",
+      "destination": "explanation/context/.harness/INSTALLATION.md",
+      "sha256_original": "b613e5d109f825bbf18e2ffabe1a9118c37c56c7f7eda4eb625d11785ac04677",
+      "sha256_published": "b613e5d109f825bbf18e2ffabe1a9118c37c56c7f7eda4eb625d11785ac04677",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/android.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/android.md",
+      "sha256_original": "0f00a2385f1068116384ba250b004d9b0ac9a18e879cfe2344cec754a749dd80",
+      "sha256_published": "0f00a2385f1068116384ba250b004d9b0ac9a18e879cfe2344cec754a749dd80",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/backend.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/backend.md",
+      "sha256_original": "32af33ec5ab6bdc093d0fa79eb3555a4e12ab0f76cd4df103dfb2c0f7880f626",
+      "sha256_published": "32af33ec5ab6bdc093d0fa79eb3555a4e12ab0f76cd4df103dfb2c0f7880f626",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/debugger.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/debugger.md",
+      "sha256_original": "6976db76073fa4a07ebaa90b2903fedb2b0604459edb530855c5b096e8abbb3e",
+      "sha256_published": "6976db76073fa4a07ebaa90b2903fedb2b0604459edb530855c5b096e8abbb3e",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/design-reader.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/design-reader.md",
+      "sha256_original": "bc8412d98eb50a5c97adaad57471e64507d7cafe9b47fc5e4c3ff73db1c41c7c",
+      "sha256_published": "bc8412d98eb50a5c97adaad57471e64507d7cafe9b47fc5e4c3ff73db1c41c7c",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/devops.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/devops.md",
+      "sha256_original": "4873c29560ccf7d2a3b8b41fc31e72dca2244cae8f8da4801569d4b47b2635e5",
+      "sha256_published": "4873c29560ccf7d2a3b8b41fc31e72dca2244cae8f8da4801569d4b47b2635e5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/flutter.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/flutter.md",
+      "sha256_original": "da9423d70205f70b65bf9f3acf570b4a812a05708ca68509fe46cb2a1956f805",
+      "sha256_published": "da9423d70205f70b65bf9f3acf570b4a812a05708ca68509fe46cb2a1956f805",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/frontend.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/frontend.md",
+      "sha256_original": "7cbff3c2e3ffe0b679172253b6f77b9756f2ffabf602f85bfef158d2ce287d5f",
+      "sha256_published": "7cbff3c2e3ffe0b679172253b6f77b9756f2ffabf602f85bfef158d2ce287d5f",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/ios.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/ios.md",
+      "sha256_original": "d61caa596f634b2dc12d54d7d4e1078b5c6b7a3c5f69bc6852b9a9ea042712de",
+      "sha256_published": "d61caa596f634b2dc12d54d7d4e1078b5c6b7a3c5f69bc6852b9a9ea042712de",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/mobile.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/mobile.md",
+      "sha256_original": "d91d3f550735c7db83740691c677ec29df05734ff1f53c0f73b5d750e6585017",
+      "sha256_published": "d91d3f550735c7db83740691c677ec29df05734ff1f53c0f73b5d750e6585017",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/node-ts.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/node-ts.md",
+      "sha256_original": "0ca7cf16a9ccbb8c3ea8a161eea34208314e976e79df4e6822f714af2137c523",
+      "sha256_published": "0ca7cf16a9ccbb8c3ea8a161eea34208314e976e79df4e6822f714af2137c523",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/planner.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/planner.md",
+      "sha256_original": "db9f101db8a2df942574598c171970f845c00375f0889bd33bd3f24b1d4e4561",
+      "sha256_published": "db9f101db8a2df942574598c171970f845c00375f0889bd33bd3f24b1d4e4561",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/python-fastapi.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/python-fastapi.md",
+      "sha256_original": "bc4908a37820025201936f8054eeaaeb62b7471eef6cbe76bbdc3f19e800dfe1",
+      "sha256_published": "bc4908a37820025201936f8054eeaaeb62b7471eef6cbe76bbdc3f19e800dfe1",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/react-ts.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/react-ts.md",
+      "sha256_original": "f507dd9b909360f21c86989dc5944d70eb3040921a17a9e736a429fafef10931",
+      "sha256_published": "f507dd9b909360f21c86989dc5944d70eb3040921a17a9e736a429fafef10931",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/reviewer.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/reviewer.md",
+      "sha256_original": "f45afed10547b85adc4f79bd0e877e05d12467ab9d1c85771153a8b75d201971",
+      "sha256_published": "f45afed10547b85adc4f79bd0e877e05d12467ab9d1c85771153a8b75d201971",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/skeptic.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/skeptic.md",
+      "sha256_original": "61ff1bc4ab9776254a6ac3d2e5e1ee147b6532dfdc23add1c87bea36dd2263f4",
+      "sha256_published": "61ff1bc4ab9776254a6ac3d2e5e1ee147b6532dfdc23add1c87bea36dd2263f4",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/terraform-yandex.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/terraform-yandex.md",
+      "sha256_original": "fa585b19b23ebea3f425881e5f62ed37fcc3cd469c48d1a230ea285dad78fdb5",
+      "sha256_published": "fa585b19b23ebea3f425881e5f62ed37fcc3cd469c48d1a230ea285dad78fdb5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/agents/visual-critic.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/agents/visual-critic.md",
+      "sha256_original": "9f83e618ea9c0c058be2b3883aedb498fb461d0677c74d49ec5be01a0af501c5",
+      "sha256_published": "9f83e618ea9c0c058be2b3883aedb498fb461d0677c74d49ec5be01a0af501c5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/design-gate.json.example",
+      "destination": "explanation/context/.harness/labs-harness/.claude/design-gate.json.example",
+      "sha256_original": "9fc50986132081a88f2b83d1cbf99658233bc662e9dddeb2a49663bfcd736832",
+      "sha256_published": "9fc50986132081a88f2b83d1cbf99658233bc662e9dddeb2a49663bfcd736832",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/hooks/test-gate.sh",
+      "destination": "explanation/context/.harness/labs-harness/.claude/hooks/test-gate.sh",
+      "sha256_original": "e4f57d46e56ad3b9162e27bd4bf8723ba7a64053b50b6bd01105799653fc1bb8",
+      "sha256_published": "e4f57d46e56ad3b9162e27bd4bf8723ba7a64053b50b6bd01105799653fc1bb8",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/hooks/visual-gate.sh",
+      "destination": "explanation/context/.harness/labs-harness/.claude/hooks/visual-gate.sh",
+      "sha256_original": "71901e65b775888654e2113b9312d654126061da8735d9b2c84aeb23ab19fd6f",
+      "sha256_published": "71901e65b775888654e2113b9312d654126061da8735d9b2c84aeb23ab19fd6f",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/settings.json",
+      "destination": "explanation/context/.harness/labs-harness/.claude/settings.json",
+      "sha256_original": "479c4226560814863a916de083310653a79d7b0bb246b88b745520b0516a4f49",
+      "sha256_published": "479c4226560814863a916de083310653a79d7b0bb246b88b745520b0516a4f49",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/skills/build/SKILL.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/skills/build/SKILL.md",
+      "sha256_original": "e10c388f2e00429c4bfead0457d5016dcbd11c3763eadcce3a5ce7f4dac43f45",
+      "sha256_published": "e10c388f2e00429c4bfead0457d5016dcbd11c3763eadcce3a5ce7f4dac43f45",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/skills/debug/SKILL.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/skills/debug/SKILL.md",
+      "sha256_original": "e21ec498b1f5e6bf5de2a3b530089dc283574ec97698218ccf95c20644d77d1e",
+      "sha256_published": "e21ec498b1f5e6bf5de2a3b530089dc283574ec97698218ccf95c20644d77d1e",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/skills/design-cover/SKILL.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/skills/design-cover/SKILL.md",
+      "sha256_original": "57aaa6b01e22c62df81ebd0f64f294ff1b2b8e88b77bbf65783727d780b3be0b",
+      "sha256_published": "57aaa6b01e22c62df81ebd0f64f294ff1b2b8e88b77bbf65783727d780b3be0b",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/skills/plan/SKILL.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/skills/plan/SKILL.md",
+      "sha256_original": "0d0e0d0a836bd27ee527f0a4b3494457fe90c29ab8c254b6faf4ffc0adb9b1f0",
+      "sha256_published": "0d0e0d0a836bd27ee527f0a4b3494457fe90c29ab8c254b6faf4ffc0adb9b1f0",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/skills/review/SKILL.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/skills/review/SKILL.md",
+      "sha256_original": "9975c22153b66ada7aa1e5c7caacf277cd986f58dfe571a876a7046895fc55a7",
+      "sha256_published": "9975c22153b66ada7aa1e5c7caacf277cd986f58dfe571a876a7046895fc55a7",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/skills/setup/SKILL.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/skills/setup/SKILL.md",
+      "sha256_original": "1e897ff7931c68c6e752f04424e858c905d82b3435361fc74d92cc74430020b0",
+      "sha256_published": "1e897ff7931c68c6e752f04424e858c905d82b3435361fc74d92cc74430020b0",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.claude/skills/visual-verify/SKILL.md",
+      "destination": "explanation/context/.harness/labs-harness/.claude/skills/visual-verify/SKILL.md",
+      "sha256_original": "5480832e2b291a07aba0511600ab04242ad3b7455dfc7282b2def09284ca80b5",
+      "sha256_published": "5480832e2b291a07aba0511600ab04242ad3b7455dfc7282b2def09284ca80b5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.gitignore",
+      "destination": "explanation/context/.harness/labs-harness/.gitignore",
+      "sha256_original": "46b7f905a5b62ae0163285327ce5a62ad9c3038fd6dec2563b0c8223a26cb866",
+      "sha256_published": "46b7f905a5b62ae0163285327ce5a62ad9c3038fd6dec2563b0c8223a26cb866",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/.memory-bank/index.md",
+      "destination": "explanation/context/.harness/labs-harness/.memory-bank/index.md",
+      "sha256_original": "f1e30dc0ec361db9f32ed35db31538fec2944fce4d3d0401f26810549cb14909",
+      "sha256_published": "f1e30dc0ec361db9f32ed35db31538fec2944fce4d3d0401f26810549cb14909",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/AGENTS.md",
+      "destination": "explanation/context/.harness/labs-harness/AGENTS.md",
+      "sha256_original": "fc19621a87a42560277128eb1471c43aca59686d6370cf2155b94046cfd4bd0f",
+      "sha256_published": "fc19621a87a42560277128eb1471c43aca59686d6370cf2155b94046cfd4bd0f",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/LICENSE",
+      "destination": "explanation/context/.harness/labs-harness/LICENSE",
+      "sha256_original": "b5b0fc78544a452a0ef028114365cfce16903087b2e86d686ab71f3f869acabb",
+      "sha256_published": "b5b0fc78544a452a0ef028114365cfce16903087b2e86d686ab71f3f869acabb",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/README.md",
+      "destination": "explanation/context/.harness/labs-harness/README.md",
+      "sha256_original": "fd657472f61e12a846d9d356bc13c3c8db96b93f0805af00783607d09a66ca01",
+      "sha256_published": "fd657472f61e12a846d9d356bc13c3c8db96b93f0805af00783607d09a66ca01",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/labs-harness/swarm-report/.gitkeep",
+      "destination": "explanation/context/.harness/labs-harness/swarm-report/.gitkeep",
+      "sha256_original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256_published": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/LICENSE.labs-harness",
+      "destination": "explanation/context/.harness/LICENSE.labs-harness",
+      "sha256_original": "b5b0fc78544a452a0ef028114365cfce16903087b2e86d686ab71f3f869acabb",
+      "sha256_published": "b5b0fc78544a452a0ef028114365cfce16903087b2e86d686ab71f3f869acabb",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/manifest.json",
+      "destination": "explanation/context/.harness/manifest.json",
+      "sha256_original": "cd8088d334c8dd6f4e46c9f60b8f48052d9c2d1076be70905d31e20bf54a5070",
+      "sha256_published": "cd8088d334c8dd6f4e46c9f60b8f48052d9c2d1076be70905d31e20bf54a5070",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/apt-base-uris.txt",
+      "destination": "explanation/context/.harness/tools/apt-base-uris.txt",
+      "sha256_original": "ce9c512fc3bc79385612dea24a77ab1aa4c505332737bb37ccadf66f66e04dea",
+      "sha256_published": "ce9c512fc3bc79385612dea24a77ab1aa4c505332737bb37ccadf66f66e04dea",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/apt-extra-uris.txt",
+      "destination": "explanation/context/.harness/tools/apt-extra-uris.txt",
+      "sha256_original": "123b4fa768699aaaf184eb4af7ea69f5e704c6312674cf1fad0a3cbc6afdbf1c",
+      "sha256_published": "123b4fa768699aaaf184eb4af7ea69f5e704c6312674cf1fad0a3cbc6afdbf1c",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/apt-uris.txt",
+      "destination": "explanation/context/.harness/tools/apt-uris.txt",
+      "sha256_original": "3b37907794ec211f0ad5318c80aa1081626ab534f196b060b2166f68d0308012",
+      "sha256_published": "3b37907794ec211f0ad5318c80aa1081626ab534f196b060b2166f68d0308012",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/armv5-eabi--musl--stable-2024.05-1.sha256",
+      "destination": "explanation/context/.harness/tools/armv5-eabi--musl--stable-2024.05-1.sha256",
+      "sha256_original": "c32e34f655f25ababc228488475d974fcecbd1a8ec7a91ad3319473f3b731295",
+      "sha256_published": "c32e34f655f25ababc228488475d974fcecbd1a8ec7a91ad3319473f3b731295",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/armv5-eabi--musl--stable-2024.05-1.tar.xz",
+      "destination": "explanation/context/.harness/tools/armv5-eabi--musl--stable-2024.05-1.tar.xz",
+      "sha256_original": "9825d9a4515a92d2251aab3228ddbb6258440b0f952b95fcaa94653a4b29c71a",
+      "sha256_published": "9825d9a4515a92d2251aab3228ddbb6258440b0f952b95fcaa94653a4b29c71a",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/bc_1.07.1-3ubuntu4_amd64.deb",
+      "destination": "explanation/context/.harness/tools/bc_1.07.1-3ubuntu4_amd64.deb",
+      "sha256_original": "cb85d5929476088533b3c5e1db2de5ab4593a69fa54243710f762197dbaea60d",
+      "sha256_published": "cb85d5929476088533b3c5e1db2de5ab4593a69fa54243710f762197dbaea60d",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/bison_2%3a3.8.2+dfsg-1build2_amd64.deb",
+      "destination": "explanation/context/.harness/tools/bison_2%3a3.8.2+dfsg-1build2_amd64.deb",
+      "sha256_original": "18f487c400da3e968a44ecb3783a443641bcd14e2b080ed9ed1167f4aa2c1612",
+      "sha256_published": "18f487c400da3e968a44ecb3783a443641bcd14e2b080ed9ed1167f4aa2c1612",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/bootlin.json",
+      "destination": "explanation/context/.harness/tools/bootlin.json",
+      "sha256_original": "533e725ce4cc907824877095db6df189f2e0bf9629595a5c8326dcb123c2021a",
+      "sha256_published": "533e725ce4cc907824877095db6df189f2e0bf9629595a5c8326dcb123c2021a",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/bzip2-base-uri.txt",
+      "destination": "explanation/context/.harness/tools/bzip2-base-uri.txt",
+      "sha256_original": "92ca1b07fba1fc272887875442c968b6027196dceedfe93e35df80f6a81b5019",
+      "sha256_published": "92ca1b07fba1fc272887875442c968b6027196dceedfe93e35df80f6a81b5019",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/bzip2-uri.txt",
+      "destination": "explanation/context/.harness/tools/bzip2-uri.txt",
+      "sha256_original": "386dba2006557fcd46d443c36cb67c9a32eabc8650d7b6aff30ab08041d09428",
+      "sha256_published": "386dba2006557fcd46d443c36cb67c9a32eabc8650d7b6aff30ab08041d09428",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/bzip2_1.0.8-5.1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/bzip2_1.0.8-5.1_amd64.deb",
+      "sha256_original": "82f56d9cfd3d2c1daa9c8df5a58f8ac076f56581bd3b5e4bf1f607d6eaf84929",
+      "sha256_published": "82f56d9cfd3d2c1daa9c8df5a58f8ac076f56581bd3b5e4bf1f607d6eaf84929",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/cpp-13-x86-64-linux-gnu_13.2.0-23ubuntu4_amd64.deb",
+      "destination": "explanation/context/.harness/tools/cpp-13-x86-64-linux-gnu_13.2.0-23ubuntu4_amd64.deb",
+      "sha256_original": "b62ca3e8fe6fee933e1e92ab4330a666c09374ae6c49d5c01144142746e409f3",
+      "sha256_published": "b62ca3e8fe6fee933e1e92ab4330a666c09374ae6c49d5c01144142746e409f3",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/cpp-13_13.2.0-23ubuntu4_amd64.deb",
+      "destination": "explanation/context/.harness/tools/cpp-13_13.2.0-23ubuntu4_amd64.deb",
+      "sha256_original": "a29077c6e40afb94dbdad2cabef4097d1db249d4efd4ffa59d11db250a12ba8b",
+      "sha256_published": "a29077c6e40afb94dbdad2cabef4097d1db249d4efd4ffa59d11db250a12ba8b",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/fakeroot_1.33-1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/fakeroot_1.33-1_amd64.deb",
+      "sha256_original": "d58b7fc73f0b7ae8b9441b0aa41e44ead0d7e4deedf5aaf5696db182eac71031",
+      "sha256_published": "d58b7fc73f0b7ae8b9441b0aa41e44ead0d7e4deedf5aaf5696db182eac71031",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/flex_2.6.4-8.2build1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/flex_2.6.4-8.2build1_amd64.deb",
+      "sha256_original": "c5604f55827b50e3f568b4731b7799f86b147454c867be02bc141d9d8ce561ff",
+      "sha256_published": "c5604f55827b50e3f568b4731b7799f86b147454c867be02bc141d9d8ce561ff",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/gcc-13-x86-64-linux-gnu_13.2.0-23ubuntu4_amd64.deb",
+      "destination": "explanation/context/.harness/tools/gcc-13-x86-64-linux-gnu_13.2.0-23ubuntu4_amd64.deb",
+      "sha256_original": "92f94ad8c5d42472fd032f7820aaeb9df2cc08559ef062a3a277573c03d26a08",
+      "sha256_published": "92f94ad8c5d42472fd032f7820aaeb9df2cc08559ef062a3a277573c03d26a08",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/gcc-13_13.2.0-23ubuntu4_amd64.deb",
+      "destination": "explanation/context/.harness/tools/gcc-13_13.2.0-23ubuntu4_amd64.deb",
+      "sha256_original": "03170f01bec12ab5a0907c16ad8f439ed3184cedfbb8ea51ba0d8ddd19d787e7",
+      "sha256_published": "03170f01bec12ab5a0907c16ad8f439ed3184cedfbb8ea51ba0d8ddd19d787e7",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libc-dev-bin_2.39-0ubuntu8_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libc-dev-bin_2.39-0ubuntu8_amd64.deb",
+      "sha256_original": "e1d2c6e9e6a4fa06a48703f57e1fad6dd643625eb0a4dd700c156d3a31e7689f",
+      "sha256_published": "e1d2c6e9e6a4fa06a48703f57e1fad6dd643625eb0a4dd700c156d3a31e7689f",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libc6-dev_2.39-0ubuntu8_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libc6-dev_2.39-0ubuntu8_amd64.deb",
+      "sha256_original": "1f03b79223d9cf1a6ed3a648f6942619dcb97b2884dba8fd12e262b6771e247a",
+      "sha256_published": "1f03b79223d9cf1a6ed3a648f6942619dcb97b2884dba8fd12e262b6771e247a",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libfakeroot_1.33-1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libfakeroot_1.33-1_amd64.deb",
+      "sha256_original": "a78087f50586595375f850b4445261f7a47a83005b05ce521331929fab49df4b",
+      "sha256_published": "a78087f50586595375f850b4445261f7a47a83005b05ce521331929fab49df4b",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libfl-dev_2.6.4-8.2build1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libfl-dev_2.6.4-8.2build1_amd64.deb",
+      "sha256_original": "5d3438b7a8bd82c8e5859dbf2fefd7523a204eff8ed5f5736fe732047e938be0",
+      "sha256_published": "5d3438b7a8bd82c8e5859dbf2fefd7523a204eff8ed5f5736fe732047e938be0",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libfl2_2.6.4-8.2build1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libfl2_2.6.4-8.2build1_amd64.deb",
+      "sha256_original": "098db71e672ded6e8194eec7132a2ca31dee49022848c7b0f77ce912d99cb445",
+      "sha256_published": "098db71e672ded6e8194eec7132a2ca31dee49022848c7b0f77ce912d99cb445",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libgcc-13-dev_13.2.0-23ubuntu4_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libgcc-13-dev_13.2.0-23ubuntu4_amd64.deb",
+      "sha256_original": "d36c9acb969dd37fdc0496120715d8bba67a5cc43a0c2569717314e6ad80020c",
+      "sha256_published": "d36c9acb969dd37fdc0496120715d8bba67a5cc43a0c2569717314e6ad80020c",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libgmp10_2%3a6.3.0+dfsg-2ubuntu6.1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libgmp10_2%3a6.3.0+dfsg-2ubuntu6.1_amd64.deb",
+      "sha256_original": "285f8a505dfa8e1b33f357a9d8d3477ad35bf18c0b34771a6df4c25923f3ae0d",
+      "sha256_published": "285f8a505dfa8e1b33f357a9d8d3477ad35bf18c0b34771a6df4c25923f3ae0d",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libisl23_0.26-3build1.1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libisl23_0.26-3build1.1_amd64.deb",
+      "sha256_original": "4e040926e50fb961fae9bf95660189d468336a4a17bc321872c434fc8f777e7f",
+      "sha256_published": "4e040926e50fb961fae9bf95660189d468336a4a17bc321872c434fc8f777e7f",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libmpc3_1.3.1-1build1.1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libmpc3_1.3.1-1build1.1_amd64.deb",
+      "sha256_original": "cebe6098bb3d66fdacac9dc6fe406a651216d9c00f27c3f9c159d15d96cdf864",
+      "sha256_published": "cebe6098bb3d66fdacac9dc6fe406a651216d9c00f27c3f9c159d15d96cdf864",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libmpfr6_4.2.1-1build1.1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libmpfr6_4.2.1-1build1.1_amd64.deb",
+      "sha256_original": "aebc1c8b69a1f98bb43dfc268daecd181116dbf40b13ee4e822eb4bdd52b493a",
+      "sha256_published": "aebc1c8b69a1f98bb43dfc268daecd181116dbf40b13ee4e822eb4bdd52b493a",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libpkgconf3_1.8.1-2build1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libpkgconf3_1.8.1-2build1_amd64.deb",
+      "sha256_original": "fc3a57e8f931ec06cb7c51acc56878f1fec247ff02a7adcab26905c2faeb2792",
+      "sha256_published": "fc3a57e8f931ec06cb7c51acc56878f1fec247ff02a7adcab26905c2faeb2792",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/libssl-dev_3.0.13-0ubuntu3_amd64.deb",
+      "destination": "explanation/context/.harness/tools/libssl-dev_3.0.13-0ubuntu3_amd64.deb",
+      "sha256_original": "7135fe0e6a78b15fe4e30660765b67887ae33b36a7902293c2d7fddc09e13397",
+      "sha256_published": "7135fe0e6a78b15fe4e30660765b67887ae33b36a7902293c2d7fddc09e13397",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/linux-headers-uri.txt",
+      "destination": "explanation/context/.harness/tools/linux-headers-uri.txt",
+      "sha256_original": "49c7c196affd41fe1b076444a85f83b7b78a2ed1cd84df4ad162b43586060496",
+      "sha256_published": "49c7c196affd41fe1b076444a85f83b7b78a2ed1cd84df4ad162b43586060496",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/linux-libc-dev_6.8.0-31.31_amd64.deb",
+      "destination": "explanation/context/.harness/tools/linux-libc-dev_6.8.0-31.31_amd64.deb",
+      "sha256_original": "21c631ba4da3d38d92a133e28a8a14278e1e00174ed135a20661d1e532e05ca5",
+      "sha256_published": "21c631ba4da3d38d92a133e28a8a14278e1e00174ed135a20661d1e532e05ca5",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/m4_1.4.19-4build1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/m4_1.4.19-4build1_amd64.deb",
+      "sha256_original": "30ea715845a1863abd55d11e47ab91513130bf347852d4cdeae69e9d98fa795c",
+      "sha256_published": "30ea715845a1863abd55d11e47ab91513130bf347852d4cdeae69e9d98fa795c",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/make_4.3-4.1build2_amd64.deb",
+      "destination": "explanation/context/.harness/tools/make_4.3-4.1build2_amd64.deb",
+      "sha256_original": "1fe6a815b56c7b6e9ce4086a363f09444bbd0a0d30e230c453d0b78e44b57a99",
+      "sha256_published": "1fe6a815b56c7b6e9ce4086a363f09444bbd0a0d30e230c453d0b78e44b57a99",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/mtools_4.0.43-1build1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/mtools_4.0.43-1build1_amd64.deb",
+      "sha256_original": "deb50411c17b001c2400dd8a0146f39d12070a2fe5e92d734b1c6d0e73119262",
+      "sha256_published": "deb50411c17b001c2400dd8a0146f39d12070a2fe5e92d734b1c6d0e73119262",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/packages-base.json",
+      "destination": "explanation/context/.harness/tools/packages-base.json",
+      "sha256_original": "a51e384a0fd420254d8dbf7aa8811131482ecce91b6c745c3ae79a717f5dc051",
+      "sha256_published": "a51e384a0fd420254d8dbf7aa8811131482ecce91b6c745c3ae79a717f5dc051",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/packages.json",
+      "destination": "explanation/context/.harness/tools/packages.json",
+      "sha256_original": "89e486b3692b5fccd17c189ee91195271e240d3980dd9337b6b7f5545ec4c894",
+      "sha256_published": "89e486b3692b5fccd17c189ee91195271e240d3980dd9337b6b7f5545ec4c894",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/pkgconf-bin_1.8.1-2build1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/pkgconf-bin_1.8.1-2build1_amd64.deb",
+      "sha256_original": "7a812f05ee1610154b433e2ad54f6e4163fcbb306b9fb31afe959afb2e5e1545",
+      "sha256_published": "7a812f05ee1610154b433e2ad54f6e4163fcbb306b9fb31afe959afb2e5e1545",
+      "navigation_adapted": false
+    },
+    {
+      "source": ".harness/tools/pkgconf_1.8.1-2build1_amd64.deb",
+      "destination": "explanation/context/.harness/tools/pkgconf_1.8.1-2build1_amd64.deb",
+      "sha256_original": "834a58031069d97d7cfb8b2f5bfd5effc69cecf7f30cc362071875f1f8dc1828",
+      "sha256_published": "834a58031069d97d7cfb8b2f5bfd5effc69cecf7f30cc362071875f1f8dc1828",
+      "navigation_adapted": false
+    },
+    {
+      "source": "AGENTS.md",
+      "destination": "explanation/context/AGENTS.md",
+      "sha256_original": "9c1faeedfffc5e3b0a18d8b6ae9a84965b2ec0508420247cd13ff80ddf1d4ab1",
+      "sha256_published": "9c1faeedfffc5e3b0a18d8b6ae9a84965b2ec0508420247cd13ff80ddf1d4ab1",
+      "navigation_adapted": false
+    },
+    {
+      "source": "CLAUDE.md",
+      "destination": "explanation/context/CLAUDE.md",
+      "sha256_original": "c38be841aa8c984567f43eb7c254d5f6d699b6d2af14c6f0772b04e3f34fec8d",
+      "sha256_published": "c38be841aa8c984567f43eb7c254d5f6d699b6d2af14c6f0772b04e3f34fec8d",
+      "navigation_adapted": false
+    },
+    {
+      "source": "swarm-report/ev3-lab-build.md",
+      "destination": "explanation/context/swarm-report/ev3-lab-build.md",
+      "sha256_original": "ca4c14fd19a5a0e7daefc25405c3a554443e4b9eb2d38fa4493e8768ad7d90a6",
+      "sha256_published": "ca4c14fd19a5a0e7daefc25405c3a554443e4b9eb2d38fa4493e8768ad7d90a6",
+      "navigation_adapted": false
+    },
+    {
+      "source": "swarm-report/ev3-lab-changes.diff",
+      "destination": "explanation/context/swarm-report/ev3-lab-changes.diff",
+      "sha256_original": "b776f9d4fb9012d4a7af9ae69481a0be44ef15b467418cf96646323ccd612841",
+      "sha256_published": "b776f9d4fb9012d4a7af9ae69481a0be44ef15b467418cf96646323ccd612841",
+      "navigation_adapted": false
+    },
+    {
+      "source": "swarm-report/ev3-lab-plan.md",
+      "destination": "explanation/context/swarm-report/ev3-lab-plan.md",
+      "sha256_original": "631d9018e786856bec8aaa40a180d90f3b5f1e23cbc3e4bfe3e6860da36470e5",
+      "sha256_published": "631d9018e786856bec8aaa40a180d90f3b5f1e23cbc3e4bfe3e6860da36470e5",
+      "navigation_adapted": false
+    },
+    {
+      "source": "swarm-report/ev3-lab-review.md",
+      "destination": "explanation/context/swarm-report/ev3-lab-review.md",
+      "sha256_original": "11f2f2ed0e9a1916d1d2f8d0a4e2dbb3a028929c0924d2a632d766e17b7b575f",
+      "sha256_published": "11f2f2ed0e9a1916d1d2f8d0a4e2dbb3a028929c0924d2a632d766e17b7b575f",
+      "navigation_adapted": false
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/audit.json",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/audit.json",
+      "sha256_original": "8752fe288fb751ddac85d5cc09f5060ce7d16023e8dfb397f6bb5a1195930f6f"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/busybox/busybox",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/busybox/busybox",
+      "sha256_original": "57b5cabff9195117b956540abde847bbe79abe4e5f8c601e5eb044270d92116c"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/busybox-applets.json",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/busybox-applets.json",
+      "sha256_original": "e143cfc6f34800c068a7e7eb26e65463e2f229571187b6b876eb1057e6b4bafe"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/ev3-lab.dtb",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/ev3-lab.dtb",
+      "sha256_original": "00677f77e1ee33859a9439dcbe04f87d0d2348708263f5aa859f70371101fe9a"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/initramfs.cpio",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/initramfs.cpio",
+      "sha256_original": "b3c76df5f5eb4585e2db527eb37e5f7fde45e9172325b920effe7506bce97332"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel/.config",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel/.config",
+      "sha256_original": "492c5aace3bb469f993a74cbc44bc0d34856cbd9b950986dd9fc2985691d627f"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel/arch/arm/boot/Image",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel/arch/arm/boot/Image",
+      "sha256_original": "c5f052c45f7b9cfcc6b5ecb3aa7b111042546fa837f7c3df75f6360b78d8cb35"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel/arch/arm/boot/zImage",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel/arch/arm/boot/zImage",
+      "sha256_original": "ce96165f678c3ec16a11a8eb3fb28982d8494d725564244d6746b0fb1e782bb6"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel/System.map",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel/System.map",
+      "sha256_original": "3825845e3eaa13f2e2cf8b67c5d80a80f93c79f4ab009393cbb04b8820899b6b"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel-info-annotated",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel-info-annotated",
+      "sha256_original": "57b5d4ec9a4413216fde6e254fc5887332899b8ebdc89deeb0b66e1fa6819b43"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel-info-arm",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel-info-arm",
+      "sha256_original": "c18c5dca3a73265b83bd3fdf356c81b55eb39c649770afc72caf2a3cd5e9dd1a"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel-info-arm.o",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel-info-arm.o",
+      "sha256_original": "a95dcf51c3b41019388e07f680b0a748aac3463424c9dc1375c62149d2823499"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel-info-host",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel-info-host",
+      "sha256_original": "d248e0fbf44b0a68608f29a1eae4bf1ddd830a016c3df1cee93968371724a5b9"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/kernel-source-check.json",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/kernel-source-check.json",
+      "sha256_original": "c22b8266b228fe0f443dcbeda5b88ac7cfadde9e23da3acce62db2a70fcd7f8e"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/preflight.json",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/preflight.json",
+      "sha256_original": "885330c10b379082d58b32e70f8b69b508e38c965323d089e1389f00ca98fe7a"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/sd.img",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/sd.img",
+      "sha256_original": "e451f1c65c6c3b8d57df6ba05d99f1f6360dc39924b26e9c330083ccb21ff5be"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/SHA256SUMS",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/SHA256SUMS",
+      "sha256_original": "584c7125235affbea46d70d908ba26da6fe42b9ad89d8f4e81abf01e46725722"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/source-check/davinci.config",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/source-check/davinci.config",
+      "sha256_original": "3a5e53db854f5c25e5369b2cc8e68e302dfee2506e067ca93c94d12c6fb1260e"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/source-check/ev3.dts",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/source-check/ev3.dts",
+      "sha256_original": "0acc6acbc4f261692ab888ad7e3f3a3c820f107e60c290c1a7752e1804ca3372"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/source-check/uboot.config",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/source-check/uboot.config",
+      "sha256_original": "d1152215e3232a75bdb2cc0a0f959b5447020584f36e391df7706188fc8073f6"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/sources-lock.json",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/sources-lock.json",
+      "sha256_original": "a62660e0cf8941c7e3d6bdd973741858a245289188c4ad95ab54b427d5188514"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/uboot/.config",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/uboot/.config",
+      "sha256_original": "772d8d8223bdc1db7e0dc0e70494ac2208d3fd9b846f91eff77eb38fa9164aad"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/uboot/u-boot",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/uboot/u-boot",
+      "sha256_original": "d629e5a535da9df0ce8472c8e7621453c09308a993bc4d8cea5ef274056b6177"
+    },
+    {
+      "source": "ОС/Задание 3 - EV3/Решение/build/uImage",
+      "archive": "explanation/build-artifacts.tar.gz",
+      "member": "build/uImage",
+      "sha256_original": "8cb74917636e2b8f8bea7e06b80be3625bdf8a929f6376cce907193f9d39bb0c"
+    }
+  ]
+}

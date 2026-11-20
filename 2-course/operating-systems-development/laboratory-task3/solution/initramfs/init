@@ -1,0 +1,41 @@
+#!/bin/sh
+export PATH=/bin:/sbin
+
+fail() {
+    echo "EV3 LAB: $*" >&2
+    echo "Stopped before switch_root. Internal storage is not mounted." >&2
+    while :; do
+        /bin/busybox sh
+        /bin/busybox sleep 1
+    done
+}
+
+/bin/busybox mount -t devtmpfs devtmpfs /dev || fail "devtmpfs"
+/bin/busybox mount -t proc proc /proc || fail "proc"
+/bin/busybox mount -t sysfs sysfs /sys || fail "sysfs"
+
+attempt=0
+while [ ! -b /dev/mmcblk0p2 ]; do
+    [ "$attempt" -lt 30 ] || fail "SD partition mmcblk0p2 missing after 30 seconds"
+    /bin/busybox sleep 1
+    attempt=$((attempt + 1))
+done
+
+identity=$(/bin/busybox blkid /dev/mmcblk0p2) || fail "cannot identify SD root"
+case "$identity" in *'LABEL="EV3ROOT"'*) ;; *) fail "unexpected SD label" ;; esac
+case "$identity" in *'TYPE="ext4"'*) ;; *) fail "SD root must be ext4" ;; esac
+[ -e /sys/class/block/mmcblk0p2/partition ] || fail "not an SD partition"
+[ "$(/bin/busybox cat /sys/class/block/mmcblk0p2/partition)" = 2 ] || fail "wrong partition"
+[ "$(/bin/busybox cat /sys/class/block/mmcblk0/device/type)" = SD ] || fail "root device is not an SD card"
+
+/bin/busybox mount -t ext4 -o ro,noload /dev/mmcblk0p2 /newroot || fail "cannot inspect rootfs"
+[ "$(/bin/busybox cat /newroot/etc/ev3-lab-id 2>/dev/null)" = EV3-LAB-SD-ONLY-v1 ] || fail "wrong rootfs marker"
+[ -x /newroot/sbin/init ] || fail "missing init"
+[ -x /newroot/root/kernel-info ] || fail "missing kernel-info"
+/bin/busybox umount /newroot || fail "cannot unmount inspection root"
+/bin/busybox mount -t ext4 -o rw /dev/mmcblk0p2 /newroot || fail "cannot mount SD root"
+
+/bin/busybox mount -o move /proc /newroot/proc || fail "move proc"
+/bin/busybox mount -o move /sys /newroot/sys || fail "move sys"
+/bin/busybox mount -o move /dev /newroot/dev || fail "move dev"
+exec /bin/busybox switch_root /newroot /sbin/init

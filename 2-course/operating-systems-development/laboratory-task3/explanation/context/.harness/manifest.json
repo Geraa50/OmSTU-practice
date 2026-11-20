@@ -1,0 +1,144 @@
+{
+  "source": "https://github.com/ayusavin/labs-harness",
+  "commit": "988b83f9d5e5c911aea355fc5159d7d38102d21a",
+  "installed": "2026-11-11",
+  "scope": "project",
+  "existing_AGENTS_preserved": true,
+  "CLAUDE_untouched": true,
+  "git_init": false,
+  "codex_stop_hooks_automatic": false,
+  "files": [
+    {
+      "path": ".claude/agents/android.md",
+      "sha256": "0f00a2385f1068116384ba250b004d9b0ac9a18e879cfe2344cec754a749dd80"
+    },
+    {
+      "path": ".claude/agents/backend.md",
+      "sha256": "32af33ec5ab6bdc093d0fa79eb3555a4e12ab0f76cd4df103dfb2c0f7880f626"
+    },
+    {
+      "path": ".claude/agents/debugger.md",
+      "sha256": "6976db76073fa4a07ebaa90b2903fedb2b0604459edb530855c5b096e8abbb3e"
+    },
+    {
+      "path": ".claude/agents/design-reader.md",
+      "sha256": "bc8412d98eb50a5c97adaad57471e64507d7cafe9b47fc5e4c3ff73db1c41c7c"
+    },
+    {
+      "path": ".claude/agents/devops.md",
+      "sha256": "4873c29560ccf7d2a3b8b41fc31e72dca2244cae8f8da4801569d4b47b2635e5"
+    },
+    {
+      "path": ".claude/agents/flutter.md",
+      "sha256": "da9423d70205f70b65bf9f3acf570b4a812a05708ca68509fe46cb2a1956f805"
+    },
+    {
+      "path": ".claude/agents/frontend.md",
+      "sha256": "7cbff3c2e3ffe0b679172253b6f77b9756f2ffabf602f85bfef158d2ce287d5f"
+    },
+    {
+      "path": ".claude/agents/ios.md",
+      "sha256": "d61caa596f634b2dc12d54d7d4e1078b5c6b7a3c5f69bc6852b9a9ea042712de"
+    },
+    {
+      "path": ".claude/agents/mobile.md",
+      "sha256": "d91d3f550735c7db83740691c677ec29df05734ff1f53c0f73b5d750e6585017"
+    },
+    {
+      "path": ".claude/agents/node-ts.md",
+      "sha256": "0ca7cf16a9ccbb8c3ea8a161eea34208314e976e79df4e6822f714af2137c523"
+    },
+    {
+      "path": ".claude/agents/planner.md",
+      "sha256": "db9f101db8a2df942574598c171970f845c00375f0889bd33bd3f24b1d4e4561"
+    },
+    {
+      "path": ".claude/agents/python-fastapi.md",
+      "sha256": "bc4908a37820025201936f8054eeaaeb62b7471eef6cbe76bbdc3f19e800dfe1"
+    },
+    {
+      "path": ".claude/agents/react-ts.md",
+      "sha256": "f507dd9b909360f21c86989dc5944d70eb3040921a17a9e736a429fafef10931"
+    },
+    {
+      "path": ".claude/agents/reviewer.md",
+      "sha256": "f45afed10547b85adc4f79bd0e877e05d12467ab9d1c85771153a8b75d201971"
+    },
+    {
+      "path": ".claude/agents/skeptic.md",
+      "sha256": "61ff1bc4ab9776254a6ac3d2e5e1ee147b6532dfdc23add1c87bea36dd2263f4"
+    },
+    {
+      "path": ".claude/agents/terraform-yandex.md",
+      "sha256": "fa585b19b23ebea3f425881e5f62ed37fcc3cd469c48d1a230ea285dad78fdb5"
+    },
+    {
+      "path": ".claude/agents/visual-critic.md",
+      "sha256": "9f83e618ea9c0c058be2b3883aedb498fb461d0677c74d49ec5be01a0af501c5"
+    },
+    {
+      "path": ".claude/design-gate.json.example",
+      "sha256": "9fc50986132081a88f2b83d1cbf99658233bc662e9dddeb2a49663bfcd736832"
+    },
+    {
+      "path": ".claude/hooks/test-gate.sh",
+      "sha256": "e4f57d46e56ad3b9162e27bd4bf8723ba7a64053b50b6bd01105799653fc1bb8"
+    },
+    {
+      "path": ".claude/hooks/visual-gate.sh",
+      "sha256": "71901e65b775888654e2113b9312d654126061da8735d9b2c84aeb23ab19fd6f"
+    },
+    {
+      "path": ".claude/settings.json",
+      "sha256": "479c4226560814863a916de083310653a79d7b0bb246b88b745520b0516a4f49"
+    },
+    {
+      "path": ".claude/skills/build/SKILL.md",
+      "sha256": "e10c388f2e00429c4bfead0457d5016dcbd11c3763eadcce3a5ce7f4dac43f45"
+    },
+    {
+      "path": ".claude/skills/debug/SKILL.md",
+      "sha256": "e21ec498b1f5e6bf5de2a3b530089dc283574ec97698218ccf95c20644d77d1e"
+    },
+    {
+      "path": ".claude/skills/design-cover/SKILL.md",
+      "sha256": "57aaa6b01e22c62df81ebd0f64f294ff1b2b8e88b77bbf65783727d780b3be0b"
+    },
+    {
+      "path": ".claude/skills/plan/SKILL.md",
+      "sha256": "0d0e0d0a836bd27ee527f0a4b3494457fe90c29ab8c254b6faf4ffc0adb9b1f0"
+    },
+    {
+      "path": ".claude/skills/review/SKILL.md",
+      "sha256": "9975c22153b66ada7aa1e5c7caacf277cd986f58dfe571a876a7046895fc55a7"
+    },
+    {
+      "path": ".claude/skills/visual-verify/SKILL.md",
+      "sha256": "5480832e2b291a07aba0511600ab04242ad3b7455dfc7282b2def09284ca80b5"
+    },
+    {
+      "path": ".agents/skills/build/SKILL.md",
+      "sha256": "fd39786fcc19ca820adb82061191f21a3bf3fa7cfeb53572e8bb7bf1347966d1"
+    },
+    {
+      "path": ".agents/skills/debug/SKILL.md",
+      "sha256": "54df66a458c6b5db92621676282e3b7a5829aa68ad5516f120cb74cc117a02bf"
+    },
+    {
+      "path": ".agents/skills/design-cover/SKILL.md",
+      "sha256": "04812e13974c8d0d59c0d7824ec2fdac76c67a02afa6a92c3621601830989a20"
+    },
+    {
+      "path": ".agents/skills/plan/SKILL.md",
+      "sha256": "b11c8228bd7c9115bfc155e3901d231da2accad0ef8cb9f2d629192a8c740741"
+    },
+    {
+      "path": ".agents/skills/review/SKILL.md",
+      "sha256": "286da5b0c58466e808cc65dc2cecea43ccae3f87b581bc678f36a3642f5cd748"
+    },
+    {
+      "path": ".agents/skills/visual-verify/SKILL.md",
+      "sha256": "08eacccc7ba1f6d73b7e81a112d2ff8005e199d4401058a5567f34306e58bbe2"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "intent": "detect",
+  "source_kind": "named_file",
+  "context_mode": "technical",
+  "protected_constraints": [
+    "facts",
+    "numbers",
+    "urls",
+    "paths",
+    "code",
+    "quotes",
+    "tables",
+    "frontmatter"
+  ],
+  "execution_evidence": {
+    "detector": "executed",
+    "mutation": "not_requested"
+  },
+  "risk_flags": {
+    "consequential_authorship_claim": false
+  },
+  "max_passes": 2,
+  "files": [
+    {
+      "file": "Разбор/README.md",
+      "score": 6,
+      "label": "Minimal AI signals",
+      "issues": 5,
+      "pass": 2,
+      "input_sha256": "6d2b1bd4c50c22ee6ca0706cc8b8179c33df7cebd81d1de7d2a39a706c455e8e"
+    },
+    {
+      "file": "Разбор/КОД_C.md",
+      "score": 3,
+      "label": "Minimal AI signals",
+      "issues": 3,
+      "pass": 2,
+      "input_sha256": "dd7a0121a515b7560d3f4e71946b64e10fd72aa34493a3752be80b033aa5181a"
+    },
+    {
+      "file": "Разбор/НОВЫЙ_ЧАТ.md",
+      "score": 5,
+      "label": "Minimal AI signals",
+      "issues": 3,
+      "pass": 2,
+      "input_sha256": "e8a68f0449e2e6983723435a22e2a9f97b0d1167a712a865ab93953ca702380a"
+    },
+    {
+      "file": "Разбор/ПОДГОТОВКА_К_СДАЧЕ.md",
+      "score": 4,
+      "label": "Minimal AI signals",
+      "issues": 4,
+      "pass": 2,
+      "input_sha256": "801f01c54e4a5d636ec0eda2ac91285fc52ea595ce785464d017ee95ad505152"
+    },
+    {
+      "file": "Разбор/ПОШАГОВО.md",
+      "score": 4,
+      "label": "Minimal AI signals",
+      "issues": 5,
+      "pass": 2,
+      "input_sha256": "b0e52bfe3c302f468c3aef85c2ca15485fa1e41d9b0f250c8a21150cd016a752"
+    },
+    {
+      "file": "Разбор/СБОРКА_И_ЗАГРУЗКА.md",
+      "score": 3,
+      "label": "Minimal AI signals",
+      "issues": 3,
+      "pass": 1,
+      "input_sha256": "a337c151e0b83e64ad9727718c2dd51e633eefa8b14926dc91852397fb0f9900"
+    },
+    {
+      "file": "Разбор/СОСТОЯНИЕ.md",
+      "score": 5,
+      "label": "Minimal AI signals",
+      "issues": 4,
+      "pass": 2,
+      "input_sha256": "92a5edf84d03b01d8017aa0bdca4f4b01dd898bcd9b47ae6fe342b199799a6b7"
+    },
+    {
+      "file": "Разбор/УСЛОВИЕ.md",
+      "score": 5,
+      "label": "Minimal AI signals",
+      "issues": 4,
+      "pass": 2,
+      "input_sha256": "14ae2c485c254f807ccfe5ac2569f3f674810b9f7b8c629303f7687a48a6ce93"
+    },
+    {
+      "file": "Решение/README.md",
+      "score": 4,
+      "label": "Minimal AI signals",
+      "issues": 3,
+      "pass": 1,
+      "input_sha256": "ca24bbd25e0d6d82d88b9b92544c0a59a1ad1bcb906634a5974d1d2655a8d6f0"
+    }
+  ]
+}

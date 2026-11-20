@@ -1,0 +1,28 @@
+// SPDX-License-Identifier: GPL-2.0-only
+// The upstream board file is compiled first; these overrides remove unused paths.
+#include "da850-lego-ev3.dts"
+
+/ {
+    model = "LEGO MINDSTORMS EV3 - SD laboratory";
+    /delete-node/ sound;
+    /delete-node/ battery;
+    /delete-node/ bt-clock;
+    /delete-node/ memory@ffff0000;
+};
+
+&i2c0 { status = "disabled"; };
+&spi0 { status = "disabled"; };
+&spi1 { status = "disabled"; };
+&serial2 {
+    status = "disabled";
+    /delete-node/ bluetooth;
+};
+&wdt { status = "disabled"; };
+&rtc0 { status = "disabled"; };
+&ecap2 { status = "disabled"; };
+&ehrpwm0 { status = "disabled"; };
+&usb1 { status = "disabled"; };
+&usb0 {
+    status = "okay";
+    dr_mode = "peripheral";
+};

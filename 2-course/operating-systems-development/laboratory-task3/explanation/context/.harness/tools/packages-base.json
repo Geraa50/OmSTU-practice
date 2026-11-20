@@ -1,0 +1,50 @@
+[
+  {
+    "file": "cpp-13_13.2.0-23ubuntu4_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gcc-13/cpp-13_13.2.0-23ubuntu4_amd64.deb",
+    "sha512": "64642160b9197176bdbaa764985379b403f91affbcc6cda19f6f1fff0ee87ad37d1233da7580caf3120005ef36bee5bb3dbce273b2160aad2a921021b3391256",
+    "bytes": 1032
+  },
+  {
+    "file": "gcc-13_13.2.0-23ubuntu4_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gcc-13/gcc-13_13.2.0-23ubuntu4_amd64.deb",
+    "sha512": "fb89347b2caf173e90c004501c8d46ded9e8e4a530eb13eda51a4ff546b33b34d4350010575dbd27671b9cf5654364f205602d102c3a66a515d527fdded2647d",
+    "bytes": 482052
+  },
+  {
+    "file": "libc-dev-bin_2.39-0ubuntu8_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc-dev-bin_2.39-0ubuntu8_amd64.deb",
+    "sha512": "031bb8bafcbaee1dcec57d0ca415411ded4f303252fc52d8279f07f5e81d466315aca1d2b017791b55e67f0dc63f37a448c8d48cfb384d6a7f5915018400dd07",
+    "bytes": 20406
+  },
+  {
+    "file": "cpp-13-x86-64-linux-gnu_13.2.0-23ubuntu4_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gcc-13/cpp-13-x86-64-linux-gnu_13.2.0-23ubuntu4_amd64.deb",
+    "sha512": "44c852e02c75a218db391eba84db8026f2c5bc58b98a1248b64bde4a345d4d1cd8ce1e05d442b16407cd836ac7a54a3e5f120ddeeecd2f67bcd80b249a145d84",
+    "bytes": 11160560
+  },
+  {
+    "file": "gcc-13-x86-64-linux-gnu_13.2.0-23ubuntu4_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gcc-13/gcc-13-x86-64-linux-gnu_13.2.0-23ubuntu4_amd64.deb",
+    "sha512": "58a8bb71729608fa75407e8bf00b858f80863ea4b40916d1f03fa03d23e6da819c566b9ee546ee4929fd80936bfc2e8288fa7be34cf9b2d50dcdbfadc9c6eb23",
+    "bytes": 21869806
+  },
+  {
+    "file": "libc6-dev_2.39-0ubuntu8_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc6-dev_2.39-0ubuntu8_amd64.deb",
+    "sha512": "19d96ae82f98a912312bd66c9c321d980a36feff97f1c2580514b1d9c528566aea553d310d1dd92ca814e4262c73a740e58b7fb756119cdd23427e7c87c5262c",
+    "bytes": 2123840
+  },
+  {
+    "file": "libgcc-13-dev_13.2.0-23ubuntu4_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gcc-13/libgcc-13-dev_13.2.0-23ubuntu4_amd64.deb",
+    "sha512": "909412d52e3a7a12db8921410f62121edcd26863964a3ccae7d0299ff1dc5eef8c0e7f338d094ac89e57ef574670c214e42ac81611aff02bb9b9aae8c4df27a5",
+    "bytes": 2687706
+  },
+  {
+    "file": "libssl-dev_3.0.13-0ubuntu3_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl-dev_3.0.13-0ubuntu3_amd64.deb",
+    "sha512": "f3c67ddcbfad1174dc78a7c48c774a62c50d2cad9864027bf37ea982ef9df333f1ab317116e621bb159c86fdd9bb785365cfb1195cff0ead0e93db5e68b9bae6",
+    "bytes": 2406170
+  }
+]

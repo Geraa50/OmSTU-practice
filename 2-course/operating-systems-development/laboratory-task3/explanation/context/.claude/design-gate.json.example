@@ -1,0 +1,83 @@
+{
+  "_comment": "Copy to .claude/design-gate.json and fill in. Absent file = the whole design loop is off.",
+
+  "platform": "web",
+  "mode": "gate",
+
+  "source": {
+    "figmaFileKey": "REPLACE_ME_OR_DELETE",
+    "refDir": "design-ref/"
+  },
+
+  "harness": {
+    "web": {
+      "storybookUrl": "http://localhost:6006",
+      "startCmd": "npm run storybook -- --ci"
+    },
+    "ios": {
+      "scheme": "MyApp",
+      "simulator": "iPhone 17 Pro",
+      "galleryLaunchArg": "-MockRung"
+    },
+    "android": {
+      "module": "app",
+      "activity": "com.example.MockGalleryActivity",
+      "rungExtra": "rung"
+    }
+  },
+
+  "thresholds": {
+    "opaque": 0.01,
+    "text": 0.05
+  },
+
+  "rungs": [
+    {
+      "id": "token-color-ramp",
+      "level": "token",
+      "files": ["src/ui/tokens.css"],
+      "ref": "design-ref/tokens/color-ramp.png",
+      "render": { "story": "tokens-color--ramp" },
+      "kind": "opaque"
+    },
+    {
+      "id": "atom-button-primary",
+      "level": "atom",
+      "files": ["src/ui/Button.tsx"],
+      "ref": "design-ref/atoms/button-primary.png",
+      "render": { "story": "ui-button--primary" },
+      "kind": "text"
+    },
+    {
+      "id": "component-pricing-card",
+      "level": "component",
+      "files": ["src/ui/PricingCard.tsx"],
+      "ref": "design-ref/components/pricing-card.png",
+      "render": { "story": "ui-pricingcard--default" },
+      "kind": "text",
+      "builtFrom": ["atom-button-primary", "token-color-ramp"]
+    },
+    {
+      "id": "screen-landing",
+      "level": "screen",
+      "files": ["src/pages/Landing.tsx"],
+      "ref": "design-ref/screens/landing.png",
+      "render": { "url": "http://localhost:3000/" },
+      "viewport": { "width": 1440, "height": 900 },
+      "kind": "text",
+      "builtFrom": ["component-pricing-card"],
+      "ignoreRegions": [{ "x": 0, "y": 0, "width": 1440, "height": 64 }]
+    }
+  ],
+
+  "_fields": {
+    "platform": "web | ios | android — picks the capture path in /visual-verify",
+    "mode": "gate = visual-gate.sh blocks 'done' on a failing or missing verdict. advisory = never blocks. Missing field = advisory.",
+    "level": "token | atom | component | screen — the build ladder. A rung is only verified after every id in builtFrom passed.",
+    "kind": "text = threshold 0.05, opaque = 0.01. Figma renders text differently from Chrome/UIKit; sub-pixel antialiasing alone costs ~0.03 on text. See /visual-verify.",
+    "files": "globs. Editing one of these with no fresh verdict is what the Stop hook catches.",
+    "ref": "1:1 PNG exported from the design. Same scale as the capture, or the run errors out.",
+    "render": "web: {story} for Storybook or {url} for a live page. ios/android: {rung} deep-link key into the debug gallery (defaults to the rung id).",
+    "ignoreRegions": "rectangles the differ skips — clocks, carousels, anything genuinely non-deterministic. Not a place to hide a real diff."
+  }
+}

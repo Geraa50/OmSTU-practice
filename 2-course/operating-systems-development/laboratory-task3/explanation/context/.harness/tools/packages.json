@@ -1,0 +1,74 @@
+[
+  {
+    "file": "libfakeroot_1.33-1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/f/fakeroot/libfakeroot_1.33-1_amd64.deb",
+    "sha512": "10486ff5a768d0588f5241c26caa191dac877a6dccff2c0680d10cc0ee7b38dc7c83de3e3fcfdd701257a6d4f156bab710576787f22ae64661037bb460d2a510",
+    "bytes": 32374
+  },
+  {
+    "file": "flex_2.6.4-8.2build1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/f/flex/flex_2.6.4-8.2build1_amd64.deb",
+    "sha512": "35bda19a3861ea29beea8a40e7d314fdb00e864e0a1dbb98cf13d32fc65915b0005f80db9e54909208a862d2225cf6902f368284b15fa30e66e3c3855faeec02",
+    "bytes": 300754
+  },
+  {
+    "file": "bison_2%3a3.8.2+dfsg-1build2_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/b/bison/bison_3.8.2%2bdfsg-1build2_amd64.deb",
+    "sha512": "bbb1dcfae12a9e246c809bd1a8b93b9e4601e18c357833ec39e6af2e67509921451503c2ad0f6404f6c0496b34c26cb7344181944771cac11212fcef133d235e",
+    "bytes": 748688
+  },
+  {
+    "file": "bc_1.07.1-3ubuntu4_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/b/bc/bc_1.07.1-3ubuntu4_amd64.deb",
+    "sha512": "c301b9384c673393578d34300dffb68626f56b8dfded5aadcadeebb85c56b3ebf720bf9a09168b09abd60d1d21c528d525fc0e3895fdd4b8ca4804e58832e8e1",
+    "bytes": 85264
+  },
+  {
+    "file": "libfl-dev_2.6.4-8.2build1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/f/flex/libfl-dev_2.6.4-8.2build1_amd64.deb",
+    "sha512": "c07674b5b6069935a077e0a64c48b38d7310962373a0c16074f825690a029ceaa86e3132b6921278fa965569076bd0a485fc4447b0b943f9c54d1e59bd248531",
+    "bytes": 6250
+  },
+  {
+    "file": "libfl2_2.6.4-8.2build1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/f/flex/libfl2_2.6.4-8.2build1_amd64.deb",
+    "sha512": "8c3b96ba38b39ede9da7c7d491d83e4b1e7d38fa4d1bfa8ab1b81eadf5b98148d482d577f1eb9d4fa3b5124e74cc88a9a7b3f36a90b9b6c74304763a75dc38d4",
+    "bytes": 9768
+  },
+  {
+    "file": "mtools_4.0.43-1build1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/m/mtools/mtools_4.0.43-1build1_amd64.deb",
+    "sha512": "68bbce34861e97e1d078f356296ee22dbbd3b7db58ce57cd30982f5af98527741546ed7629959f4014c68391c1270546197a3201398f626e5b2eebda358d3e0c",
+    "bytes": 196676
+  },
+  {
+    "file": "make_4.3-4.1build2_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/m/make-dfsg/make_4.3-4.1build2_amd64.deb",
+    "sha512": "3294c784a9900c494e1a9f49188aa12bf1ccf74dda5cf0930495e880fe83c0c68401aaf2ce1d42fd36b13d4af720f97910fe9b43128d3e4d769269412981a58e",
+    "bytes": 179752
+  },
+  {
+    "file": "libmpc3_1.3.1-1build1.1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/m/mpclib3/libmpc3_1.3.1-1build1.1_amd64.deb",
+    "sha512": "3caaa7bd62d7503f10604827b2804c2c50346b27a491782bb59692089b45ea55f17168a50dd972cab5654c746a14aa579eee3c61eaaa22abdd2f6557c26e9966",
+    "bytes": 54636
+  },
+  {
+    "file": "libisl23_0.26-3build1.1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/i/isl/libisl23_0.26-3build1.1_amd64.deb",
+    "sha512": "68329e34bf009a1d307d9a87c6446883462ec0c31124994d75dc9a07052e40c8663bbcc4147bc44808ccf3824b8dae589964cd32fe207943c54ea3bdd10fcef4",
+    "bytes": 679812
+  },
+  {
+    "file": "libgmp10_2%3a6.3.0+dfsg-2ubuntu6.1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gmp/libgmp10_6.3.0%2bdfsg-2ubuntu6.1_amd64.deb",
+    "sha512": "ff27802aec052df6e05ae77c31aaa5cfeafe092e0cb8a230e2c74deac5ba658469a9516c74de1fb474c2696d11a147b2b4c0e304a305e37d1dd70680abe09fde",
+    "bytes": 253460
+  },
+  {
+    "file": "libmpfr6_4.2.1-1build1.1_amd64.deb",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/m/mpfr4/libmpfr6_4.2.1-1build1.1_amd64.deb",
+    "sha512": "dd8cbf548f91e7e84dae89ed4117eb4c4b17ba9236ec348f1a02ddcfc74662a4f1d84ae964c242126be78f5d4406f3d38bf8041549ecbb5363e95d2c52e60d52",
+    "bytes": 353020
+  }
+]

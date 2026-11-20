@@ -1,0 +1,7 @@
+* -text
+*.pdf binary
+*.mhtml binary
+*.tar.gz binary
+*.tar.xz binary
+*.deb binary
+*.zip binary

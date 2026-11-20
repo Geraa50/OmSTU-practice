@@ -1,0 +1,114 @@
+[
+  {
+    "file": "README.md",
+    "result_keys": [
+      "score",
+      "label",
+      "issues",
+      "stats",
+      "document_classification",
+      "class_probabilities",
+      "confidence_category",
+      "highlight_sentence_for_ai"
+    ],
+    "score": 6,
+    "label": "Minimal AI signals",
+    "issue_count": 5
+  },
+  {
+    "file": "КОД_C.md",
+    "result_keys": [
+      "score",
+      "label",
+      "issues",
+      "stats",
+      "document_classification",
+      "class_probabilities",
+      "confidence_category",
+      "highlight_sentence_for_ai"
+    ],
+    "score": 3,
+    "label": "Minimal AI signals",
+    "issue_count": 3
+  },
+  {
+    "file": "НОВЫЙ_ЧАТ.md",
+    "result_keys": [
+      "score",
+      "label",
+      "issues",
+      "stats",
+      "document_classification",
+      "class_probabilities",
+      "confidence_category",
+      "highlight_sentence_for_ai"
+    ],
+    "score": 5,
+    "label": "Minimal AI signals",
+    "issue_count": 3
+  },
+  {
+    "file": "ПОДГОТОВКА_К_СДАЧЕ.md",
+    "result_keys": [
+      "score",
+      "label",
+      "issues",
+      "stats",
+      "document_classification",
+      "class_probabilities",
+      "confidence_category",
+      "highlight_sentence_for_ai"
+    ],
+    "score": 4,
+    "label": "Minimal AI signals",
+    "issue_count": 4
+  },
+  {
+    "file": "ПОШАГОВО.md",
+    "result_keys": [
+      "score",
+      "label",
+      "issues",
+      "stats",
+      "document_classification",
+      "class_probabilities",
+      "confidence_category",
+      "highlight_sentence_for_ai"
+    ],
+    "score": 4,
+    "label": "Minimal AI signals",
+    "issue_count": 5
+  },
+  {
+    "file": "СОСТОЯНИЕ.md",
+    "result_keys": [
+      "score",
+      "label",
+      "issues",
+      "stats",
+      "document_classification",
+      "class_probabilities",
+      "confidence_category",
+      "highlight_sentence_for_ai"
+    ],
+    "score": 5,
+    "label": "Minimal AI signals",
+    "issue_count": 4
+  },
+  {
+    "file": "УСЛОВИЕ.md",
+    "result_keys": [
+      "score",
+      "label",
+      "issues",
+      "stats",
+      "document_classification",
+      "class_probabilities",
+      "confidence_category",
+      "highlight_sentence_for_ai"
+    ],
+    "score": 5,
+    "label": "Minimal AI signals",
+    "issue_count": 4
+  }
+]

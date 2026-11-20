@@ -1,0 +1,4 @@
+solution/build/
+solution/upstream/
+**/__pycache__/
+*.pyc

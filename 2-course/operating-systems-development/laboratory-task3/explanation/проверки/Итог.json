@@ -1,0 +1,103 @@
+{
+  "computer_preparation": "passed",
+  "test_count": 48,
+  "skipped": 0,
+  "tests_log": "tests-final-all.log",
+  "image_bytes": 268435456,
+  "image_sha256": "e451f1c65c6c3b8d57df6ba05d99f1f6360dc39924b26e9c330083ccb21ff5be",
+  "hardware_tested": false,
+  "hardware_approval": false,
+  "card_written": false,
+  "artifacts": [
+    {
+      "file": "uImage",
+      "bytes": 3493440,
+      "sha256": "8cb74917636e2b8f8bea7e06b80be3625bdf8a929f6376cce907193f9d39bb0c"
+    },
+    {
+      "file": "ev3-lab.dtb",
+      "bytes": 20040,
+      "sha256": "00677f77e1ee33859a9439dcbe04f87d0d2348708263f5aa859f70371101fe9a"
+    },
+    {
+      "file": "initramfs.cpio",
+      "bytes": 365056,
+      "sha256": "b3c76df5f5eb4585e2db527eb37e5f7fde45e9172325b920effe7506bce97332"
+    },
+    {
+      "file": "sd.img",
+      "bytes": 268435456,
+      "sha256": "e451f1c65c6c3b8d57df6ba05d99f1f6360dc39924b26e9c330083ccb21ff5be"
+    },
+    {
+      "file": "audit.json",
+      "bytes": 4116,
+      "sha256": "8752fe288fb751ddac85d5cc09f5060ce7d16023e8dfb397f6bb5a1195930f6f"
+    },
+    {
+      "file": "kernel-source-check.json",
+      "bytes": 973,
+      "sha256": "c22b8266b228fe0f443dcbeda5b88ac7cfadde9e23da3acce62db2a70fcd7f8e"
+    },
+    {
+      "file": "sources-lock.json",
+      "bytes": 633,
+      "sha256": "a62660e0cf8941c7e3d6bdd973741858a245289188c4ad95ab54b427d5188514"
+    },
+    {
+      "file": "preflight.json",
+      "bytes": 1233,
+      "sha256": "885330c10b379082d58b32e70f8b69b508e38c965323d089e1389f00ca98fe7a"
+    },
+    {
+      "file": "busybox-applets.json",
+      "bytes": 459,
+      "sha256": "e143cfc6f34800c068a7e7eb26e65463e2f229571187b6b876eb1057e6b4bafe"
+    },
+    {
+      "file": "kernel-info-arm",
+      "bytes": 93332,
+      "sha256": "c18c5dca3a73265b83bd3fdf356c81b55eb39c649770afc72caf2a3cd5e9dd1a"
+    },
+    {
+      "file": "kernel-info-host",
+      "bytes": 1444760,
+      "sha256": "d248e0fbf44b0a68608f29a1eae4bf1ddd830a016c3df1cee93968371724a5b9"
+    },
+    {
+      "file": "busybox/busybox",
+      "bytes": 361732,
+      "sha256": "57b5cabff9195117b956540abde847bbe79abe4e5f8c601e5eb044270d92116c"
+    },
+    {
+      "file": "kernel/.config",
+      "bytes": 85025,
+      "sha256": "492c5aace3bb469f993a74cbc44bc0d34856cbd9b950986dd9fc2985691d627f"
+    },
+    {
+      "file": "kernel/arch/arm/boot/zImage",
+      "bytes": 3473336,
+      "sha256": "ce96165f678c3ec16a11a8eb3fb28982d8494d725564244d6746b0fb1e782bb6"
+    },
+    {
+      "file": "kernel/arch/arm/boot/Image",
+      "bytes": 6802092,
+      "sha256": "c5f052c45f7b9cfcc6b5ecb3aa7b111042546fa837f7c3df75f6360b78d8cb35"
+    },
+    {
+      "file": "kernel/System.map",
+      "bytes": 858685,
+      "sha256": "3825845e3eaa13f2e2cf8b67c5d80a80f93c79f4ab009393cbb04b8820899b6b"
+    },
+    {
+      "file": "uboot/.config",
+      "bytes": 32484,
+      "sha256": "772d8d8223bdc1db7e0dc0e70494ac2208d3fd9b846f91eff77eb38fa9164aad"
+    },
+    {
+      "file": "uboot/u-boot",
+      "bytes": 2243196,
+      "sha256": "d629e5a535da9df0ce8472c8e7621453c09308a993bc4d8cea5ef274056b6177"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "linux": {
+    "url": "https://github.com/torvalds/linux.git",
+    "tag": "v6.18",
+    "tag_object": "f7b88edb52c8dd01b7e576390d658ae6eef0e134",
+    "commit": "7d0a66e4bb9081d75c82ec4957c50034cb0ea449"
+  },
+  "busybox": {
+    "url": "https://git.busybox.net/busybox.git",
+    "tag": "1_38_0",
+    "tag_object": "fc71374dfccd46448c62947269a35f1420d7ee28",
+    "commit": "fc71374dfccd46448c62947269a35f1420d7ee28"
+  },
+  "uboot": {
+    "url": "https://github.com/u-boot/u-boot.git",
+    "tag": "v2026.10",
+    "tag_object": "a58e2b7af42c179ace2c6210de0a219fa3f3cf3c",
+    "commit": "5508406582f6f7120dce0c4b3059819a41788db2"
+  }
+}

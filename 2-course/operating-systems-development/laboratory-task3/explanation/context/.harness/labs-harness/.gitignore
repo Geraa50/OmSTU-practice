@@ -1,0 +1,12 @@
+# Per-session hook state (loop-guard counters) — never commit
+.claude/sessions/
+
+# Captures and diffs from /visual-verify — regenerated every run, never review state
+swarm-report/visual/
+
+# Binary fills extracted from the .fig — tracked by sha256 in design-ref/ASSETS.md instead.
+# design-ref/structure/ is the opposite: it MUST be committed, it is the design changelog.
+design-ref/assets/
+
+# OS cruft
+.DS_Store

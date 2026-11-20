@@ -1,0 +1,84 @@
+{
+  "file": "ev3-lab-kit.zip",
+  "bytes": 34408,
+  "sha256": "c220a55a63708d0cf2ce4b5c7bcb94f1ba1f86784218f918b1039c73ba663645",
+  "entries": [
+    {
+      "file": "config/busybox.fragment",
+      "sha256": "ee2042d12538d3be4896449029262d301cf0fdd8b2debf9ab83e92eb582e2a9a"
+    },
+    {
+      "file": "config/ev3-lab.dts",
+      "sha256": "9716544ef7aa812458def2933c460b9597f0965601e94f9fb1a807883bd992b6"
+    },
+    {
+      "file": "config/linux.fragment",
+      "sha256": "4e2dad77d4e87223be0fc570301926c148311b97c1f7aee3bfb490dbc046ec25"
+    },
+    {
+      "file": "config/sources.json",
+      "sha256": "a62660e0cf8941c7e3d6bdd973741858a245289188c4ad95ab54b427d5188514"
+    },
+    {
+      "file": "initramfs/init",
+      "sha256": "d6d839c68b2501da9ff7487e88d39c31d3b63f69f2e82efd30c24e3619f73f9d"
+    },
+    {
+      "file": "Makefile",
+      "sha256": "68d23d666d2a6cb455136c9a22cfa2ba4c415f63d1c249dfd010954f05e396e8"
+    },
+    {
+      "file": "README.md",
+      "sha256": "ca24bbd25e0d6d82d88b9b92544c0a59a1ad1bcb906634a5974d1d2655a8d6f0"
+    },
+    {
+      "file": "rootfs/etc/ev3-lab-id",
+      "sha256": "1fe92778d0c659393bb381dcfeb06f8af6e7aa0969a37ec40d0ff7c2a8d7d5db"
+    },
+    {
+      "file": "rootfs/etc/inittab",
+      "sha256": "9dc568268a0f034f773a92ddc6416c6694577d2e5dd056905085baa03f3219a4"
+    },
+    {
+      "file": "rootfs/etc/rcK",
+      "sha256": "1128f3a1380bd6e90d04c20347eb67cb4dcc2e629d195999d6753a2863c99faf"
+    },
+    {
+      "file": "rootfs/etc/rcS",
+      "sha256": "73668ffea33c018581d0bd3aef736a12167f59b29bd21ed2ba24dd7a2336c81e"
+    },
+    {
+      "file": "scripts/check_output.py",
+      "sha256": "4ebac74925a0f5451ef37f77b8817b3fee5186dd6160beaf7b3dd079ca373218"
+    },
+    {
+      "file": "scripts/lab.py",
+      "sha256": "47686d1da5442fd7b01e4f6a4df4b30ecf3d78e94d448f6664c27e349ce9d126"
+    },
+    {
+      "file": "scripts/make_ext4.sh",
+      "sha256": "629b4bff5e3dc243ddb9bd6c27ade56d363b3d8f4d8d14bf3b9afc466ca1d289"
+    },
+    {
+      "file": "src/kernel-info.c",
+      "sha256": "004aca3cbe92a701781caac99bb1ce0c2fbaa144e237fff8225fefc21e6b87e9"
+    },
+    {
+      "file": "tests/test_build_tools.py",
+      "sha256": "6ab0d0b3b5b5cf3f3d01302c5fcbd07013cc67b2c373cbe7d0833ec3c1eb3d95"
+    },
+    {
+      "file": "tests/test_dts_source.py",
+      "sha256": "6c791c2eafe49e23b493ebf2a7d57f0d0345963ba3a9d138ecb1e82295fe84a2"
+    },
+    {
+      "file": "tests/test_image_integrity.py",
+      "sha256": "d732a12f263a2e4123ed81e5d40250c256e09776f4b3ed5d284b033ed0e18096"
+    },
+    {
+      "file": "tests/test_kernel_info.py",
+      "sha256": "ae47b03f4b1eea11844de890bcef4a0a6368f5b4aed524f063c9652c70a9d343"
+    }
+  ],
+  "crc_and_member_bytes_checked": true
+}

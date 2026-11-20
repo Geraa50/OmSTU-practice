@@ -1,0 +1,1 @@
+'http://archive.ubuntu.com/ubuntu/pool/main/b/bzip2/bzip2_1.0.8-5.1_amd64.deb' bzip2_1.0.8-5.1_amd64.deb 34526 SHA512:2d43a1ebc79f1f8c8d77deae5084284a808cdb5e25fc836da66c7dacd294e29d5717430187c17e3e3f8b605af1189402629e64ba1423f08c263e32bce991c9f1

@@ -1,0 +1,57 @@
+python3 -m unittest discover -s tests -v
+test_final_config_rejects_enabled_write_interfaces (test_build_tools.ConfigTests.test_final_config_rejects_enabled_write_interfaces) ... ok
+test_minimal_required_config_passes (test_build_tools.ConfigTests.test_minimal_required_config_passes) ... ok
+test_missing_required_drivers_fail (test_build_tools.ConfigTests.test_missing_required_drivers_fail) ... ok
+test_source_pins_are_exact_commits_not_placeholders (test_build_tools.ConfigTests.test_source_pins_are_exact_commits_not_placeholders) ... ok
+test_active_parent_not_hidden_by_disabled_child (test_build_tools.DeviceTreeTests.test_active_parent_not_hidden_by_disabled_child) ... ok
+test_disabled_controllers_pass (test_build_tools.DeviceTreeTests.test_disabled_controllers_pass) ... ok
+test_truncated_or_corrupt_tree_fails (test_build_tools.DeviceTreeTests.test_truncated_or_corrupt_tree_fails) ... ok
+test_ext4_listing_includes_dotfiles_and_rejects_missing_directory (test_build_tools.ImageTests.test_ext4_listing_includes_dotfiles_and_rejects_missing_directory) ... ok
+test_mbr_partition_boundaries_and_types (test_build_tools.ImageTests.test_mbr_partition_boundaries_and_types) ... ok
+test_newc_contains_executable_pid1_and_zero_owners (test_build_tools.ImageTests.test_newc_contains_executable_pid1_and_zero_owners) ... ok
+test_oversize_and_truncated_uimage_rejected (test_build_tools.ImageTests.test_oversize_and_truncated_uimage_rejected) ... ok
+test_uimage_crc_addresses_and_corruption (test_build_tools.ImageTests.test_uimage_crc_addresses_and_corruption) ... ok
+test_valid_crc_does_not_allow_substituted_kernel (test_build_tools.ImageTests.test_valid_crc_does_not_allow_substituted_kernel) ... ok
+test_atomic_rewrite_changes_only_regular_output (test_build_tools.OutputPathTests.test_atomic_rewrite_changes_only_regular_output) ... ok
+test_checked_rewrite_preserves_outside_symlink_target (test_build_tools.OutputPathTests.test_checked_rewrite_preserves_outside_symlink_target) ... ok
+test_checked_rewrite_rejects_hardlink_without_modifying_original (test_build_tools.OutputPathTests.test_checked_rewrite_rejects_hardlink_without_modifying_original) ... ok
+test_compiler_source_reference_symlink_stays_inside_build (test_build_tools.OutputPathTests.test_compiler_source_reference_symlink_stays_inside_build) ... ok
+test_compiler_tree_rejects_external_symlink (test_build_tools.OutputPathTests.test_compiler_tree_rejects_external_symlink) ... ok
+test_existing_file_is_not_overwritten (test_build_tools.OutputPathTests.test_existing_file_is_not_overwritten) ... ok
+test_make_path_excludes_windows_quotes_and_shell_fragments (test_build_tools.OutputPathTests.test_make_path_excludes_windows_quotes_and_shell_fragments) ... ok
+test_new_file_inside_work_directory (test_build_tools.OutputPathTests.test_new_file_inside_work_directory) ... ok
+test_outside_and_parent_traversal_rejected (test_build_tools.OutputPathTests.test_outside_and_parent_traversal_rejected) ... ok
+test_symlinked_parent_is_rejected (test_build_tools.OutputPathTests.test_symlinked_parent_is_rejected) ... ok
+test_windows_reserved_device_name_rejected_on_any_host (test_build_tools.OutputPathTests.test_windows_reserved_device_name_rejected_on_any_host) ... ok
+test_board_override_has_no_dangling_phandle_references (test_dts_source.BoardSourceTests.test_board_override_has_no_dangling_phandle_references) ... ok
+test_hidden_boot_script_is_rejected (test_image_integrity.ActualImageIntegrityTests.test_hidden_boot_script_is_rejected) ... Rejected private corruption: Unexpected files on boot partition
+ok
+test_modified_startup_bytes_are_rejected (test_image_integrity.ActualImageIntegrityTests.test_modified_startup_bytes_are_rejected) ... Rejected private corruption: Rootfs bytes do not match approved input: /etc/rcS
+ok
+test_substituted_mount_alias_is_rejected (test_image_integrity.ActualImageIntegrityTests.test_substituted_mount_alias_is_rejected) ... Rejected private corruption: Unexpected BusyBox applet alias: mount
+ok
+test_annotated_copy_equivalence (test_kernel_info.KernelInfoTests.test_annotated_copy_equivalence) ... ok
+test_complete_fixture (test_kernel_info.KernelInfoTests.test_complete_fixture) ... ok
+test_empty_mounts_is_reported (test_kernel_info.KernelInfoTests.test_empty_mounts_is_reported) ... ok
+test_empty_process_snapshot (test_kernel_info.KernelInfoTests.test_empty_process_snapshot) ... ok
+test_help (test_kernel_info.KernelInfoTests.test_help) ... ok
+test_idle_can_exceed_uptime_on_multicore_host (test_kernel_info.KernelInfoTests.test_idle_can_exceed_uptime_on_multicore_host) ... ok
+test_invalid_arguments (test_kernel_info.KernelInfoTests.test_invalid_arguments) ... ok
+test_invalid_release_values (test_kernel_info.KernelInfoTests.test_invalid_release_values) ... ok
+test_invalid_uptime_values (test_kernel_info.KernelInfoTests.test_invalid_uptime_values) ... ok
+test_large_mount_list_is_not_truncated (test_kernel_info.KernelInfoTests.test_large_mount_list_is_not_truncated) ... ok
+test_literal_backslash_in_wsl_driver_options (test_kernel_info.KernelInfoTests.test_literal_backslash_in_wsl_driver_options) ... ok
+test_malformed_mount_rows (test_kernel_info.KernelInfoTests.test_malformed_mount_rows) ... ok
+test_missing_mounts (test_kernel_info.KernelInfoTests.test_missing_mounts) ... ok
+test_missing_proc_directory (test_kernel_info.KernelInfoTests.test_missing_proc_directory) ... ok
+test_missing_release (test_kernel_info.KernelInfoTests.test_missing_release) ... ok
+test_missing_uptime (test_kernel_info.KernelInfoTests.test_missing_uptime) ... ok
+test_mount_escape_sequences (test_kernel_info.KernelInfoTests.test_mount_escape_sequences) ... ok
+test_only_numeric_top_level_directories (test_kernel_info.KernelInfoTests.test_only_numeric_top_level_directories) ... ok
+test_real_linux_measurements (test_kernel_info.KernelInfoTests.test_real_linux_measurements) ... ok
+test_release_without_final_newline (test_kernel_info.KernelInfoTests.test_release_without_final_newline) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 13.604s
+
+OK
