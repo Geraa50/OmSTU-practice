@@ -1,0 +1,63 @@
+$ uname -r
+6.18.0
+
+$ cat /proc/mounts
+devtmpfs /dev devtmpfs rw,relatime,size=20672k,nr_inodes=5168,mode=755 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+/dev/mmcblk0p2 / ext4 rw,relatime 0 0
+tmpfs /tmp tmpfs rw,relatime 0 0
+
+$ /root/kernel-info
+Версия ядра: 6.18.0
+Время работы: 167.14 с
+Процессов (снимок /proc): 33
+Смонтированные файловые системы:
+devtmpfs -> /dev (devtmpfs; rw,relatime,size=20672k,nr_inodes=5168,mode=755)
+proc -> /proc (proc; rw,relatime)
+sysfs -> /sys (sysfs; rw,relatime)
+/dev/mmcblk0p2 -> / (ext4; rw,relatime)
+tmpfs -> /tmp (tmpfs; rw,relatime)
+
+$ ls -ld /root; test ! -e /root/test && test ! -L /root/test
+drwxrwxr-x    2      4096 /root
+
+$ printf '%s\n' HYPE > /root/test
+
+$ cat /root/test
+HYPE
+
+poweroff
+starting pid 58, tty '': '/etc/rcK'
+# Stopping EV3 SD system. Keep SD inserted.
+EXT4-fs (mmcblk0p2): re-mounted 1ed46224-9c6b-40cc-a4dc-99728c509d82 ro.
+The system is going down NOW!
+Sent SIGTERM to all processes
+Sent SIGKILL to all processes
+Requesting system poweroff
+------------[ cut here ]------------
+WARNING: CPU: 0 PID: 51 at drivers/usb/gadget/function/u_serial.c:703 gs_close+0x1b8/0x290
+CPU: 0 UID: 0 PID: 51 Comm: sh Not tainted 6.18.0 #1 PREEMPT 
+Hardware name: Generic DA850/OMAP-L138/AM18x
+Call trace: 
+ unwind_backtrace from show_stack+0x10/0x14
+ show_stack from dump_stack_lvl+0x3c/0x4c
+ dump_stack_lvl from __warn+0x78/0xe8
+ __warn from warn_slowpath_fmt+0x1a8/0x1bc
+ warn_slowpath_fmt from gs_close+0x1b8/0x290
+ gs_close from tty_release+0xe8/0x4dc
+ tty_release from __fput+0xc8/0x2b8
+ __fput from task_work_run+0xa8/0xd4
+ task_work_run from do_exit+0x2e8/0xa18
+ do_exit from do_group_exit+0x40/0xd0
+ do_group_exit from get_signal+0x90c/0x98c
+ get_signal from do_work_pending+0x268/0x560
+ do_work_pending from slow_work_pending+0xc/0x24
+Exception stack(0xc48d9fb0 to 0xc48d9ff8)
+9fa0:                                     beb7eb64 00000001 00000000 beb7eac4
+9fc0: 00000008 beb7eac4 00000001 00000150 beb7eb64 00000000 beb7ec1d 00119f4c
+9fe0: 00115125 beb7ea70 00000054 0007aac0 20000010 beb7eb64
+---[ end trace 0000000000000000 ]---
+reboot: Power down
+
+USB: device reports readiness to read but returned no data (device disconnected or multiple access on port?)

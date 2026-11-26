@@ -1,0 +1,24 @@
+NAME        PATH           TYPE         SIZE MODEL                         SERIAL       TRAN   MOUNTPOINTS
+loop0       /dev/loop0     loop         4096                                                   /snap/bare/5
+loop1       /dev/loop1     loop     77549568                                                   /snap/core22/2292
+loop2       /dev/loop2     loop     70094848                                                   /snap/core24/1587
+loop3       /dev/loop3     loop     70049792                                                   /snap/core24/1643
+loop4       /dev/loop4     loop    263892992                                                   /snap/firefox/7766
+loop5       /dev/loop5     loop    267333632                                                   /snap/firefox/7967
+loop6       /dev/loop6     loop     19386368                                                   /snap/firmware-updater/210
+loop7       /dev/loop7     loop     17244160                                                   /snap/firmware-updater/216
+loop8       /dev/loop8     loop    557187072                                                   /snap/gnome-42-2204/247
+loop9       /dev/loop9     loop    645951488                                                   /snap/gnome-46-2404/184
+loop10      /dev/loop10    loop     96141312                                                   /snap/gtk-common-themes/1535
+loop11      /dev/loop11    loop    421507072                                                   /snap/mesa-2404/1839
+loop12      /dev/loop12    loop     11354112                                                   /snap/snap-store/1270
+loop13      /dev/loop13    loop     51654656                                                   /snap/snapd/26865
+loop14      /dev/loop14    loop     52535296                                                   /snap/snapd/27710
+loop15      /dev/loop15    loop       593920                                                   /snap/snapd-desktop-integration/361
+loop16      /dev/loop16    loop       847872                                                   /snap/snapd-desktop-integration/391
+nvme0n1     /dev/nvme0n1   disk 512110190592 WD PC SN740 SDDPNQD-512G-1006 23071W804502 nvme   
+├─nvme0n1p1 /dev/nvme0n1p1 part    104857600                                            nvme   /boot/efi
+├─nvme0n1p2 /dev/nvme0n1p2 part     16777216                                            nvme   
+├─nvme0n1p3 /dev/nvme0n1p3 part 405258895360                                            nvme   
+├─nvme0n1p4 /dev/nvme0n1p4 part   1021313024                                            nvme   
+└─nvme0n1p5 /dev/nvme0n1p5 part 104857600000                                            nvme   /
